@@ -9,9 +9,12 @@ const root=path.resolve(__dirname,'..'),out=path.join(root,'test-results');
 fs.mkdirSync(out,{recursive:true});
 let server,browser;
 async function main(){
-  const port=process.env.TEST_PORT||'29451',base=`http://127.0.0.1:${port}/`;
-  server=spawn(process.execPath,['scripts/serve.mjs'],{cwd:root,env:{...process.env,PORT:port,HOST:'127.0.0.1'},stdio:['ignore','pipe','pipe']});
-  await new Promise((resolve,reject)=>{const timer=setTimeout(()=>reject(Error('Test server timed out')),15000);server.stdout.once('data',()=>{clearTimeout(timer);resolve();});server.once('exit',c=>reject(Error('Test server exited '+c)));server.stderr.on('data',b=>process.stderr.write(b));});
+  const port=process.env.TEST_PORT||'29451',base=process.env.TEST_URL||`http://127.0.0.1:${port}/`;
+  assert(base.endsWith('/'),'TEST_URL must end with a slash');
+  if(!process.env.TEST_URL){
+    server=spawn(process.execPath,['scripts/serve.mjs'],{cwd:root,env:{...process.env,PORT:port,HOST:'127.0.0.1'},stdio:['ignore','pipe','pipe']});
+    await new Promise((resolve,reject)=>{const timer=setTimeout(()=>reject(Error('Test server timed out')),15000);server.stdout.once('data',()=>{clearTimeout(timer);resolve();});server.once('exit',c=>reject(Error('Test server exited '+c)));server.stderr.on('data',b=>process.stderr.write(b));});
+  }
   browser=await chromium.launch({headless:true,args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
   const context=await browser.newContext({viewport:{width:1440,height:900}});
   await context.addInitScript(()=>{
@@ -71,7 +74,7 @@ async function main(){
   await page.setViewportSize({width:1440,height:900});requests.length=0;await page.reload({waitUntil:'domcontentloaded'});await ready();
   const modelTransfers=requests.filter(u=>/assets\/(vision-ready|vision-v2|hand_landmarker\.task)/.test(u));assert.deepEqual(modelTransfers,[]);
   assert.deepEqual(external,[]);assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);
-  const result={passed:true,scope:'Real MediaPipe on two public fixture images, scripted keyboard and four actual Rapier grasp/place cases. Not a human-camera study.',filter,grasps,warmModelTransfers:modelTransfers.length,externalRequests:external,missing,pageErrors:errors};
+  const result={passed:true,url:base,scope:'Real MediaPipe on two public fixture images, scripted keyboard and four actual Rapier grasp/place cases. Not a human-camera study.',filter,grasps,warmModelTransfers:modelTransfers.length,externalRequests:external,missing,pageErrors:errors};
   fs.writeFileSync(path.join(out,'browser.json'),JSON.stringify(result,null,2));console.log('PASS responsive layout and warm reload without model transfer');
 }
 main().catch(e=>{console.error(e);if(process.env.GITHUB_ACTIONS)console.error('::error::'+e.message.replace(/%/g,'%25').replace(/\r/g,'%0D').replace(/\n/g,'%0A'));process.exitCode=1;}).finally(async()=>{await browser?.close();server?.kill('SIGTERM');});

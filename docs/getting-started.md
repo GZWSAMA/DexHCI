@@ -46,6 +46,8 @@ The [GitHub Pages workflow](../.github/workflows/pages.yml) builds and deploys t
 
 For a repository's first deployment, select **GitHub Actions** under **Settings → Pages → Build and deployment → Source**. This one-time repository setting requires an administrator or maintainer; a Git SSH key can push the workflow but cannot change this setting through Git. Once enabled, pushes to `main` automatically update the public HTTPS site. The site runs all vision and physics locally in the visitor's browser and uses the same-origin model assets included in the build.
 
+After deployment, the workflow runs the browser integration checks against the **public HTTPS URL**: actual MediaPipe inference on public fixtures, keyboard input, four grasp/place cases and warm-cache loading. Screenshots and the result JSON are retained as workflow artifacts. To run the same check locally against the published site, install the Playwright browser and run `TEST_URL=https://gzwsama.github.io/DexHCI/ npm run test:browser` on a POSIX shell. Without `TEST_URL`, the test starts its own local server as usual.
+
 If you enforce a Content Security Policy, allow the application's inline bootstrap, `blob:` workers/modules, and WASM compilation as appropriate for your host. The provided Node server is intended for local development; production TLS, access logs, and service supervision belong to your host.
 
 ## Troubleshooting

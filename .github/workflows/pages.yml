@@ -33,7 +33,34 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v5
+  verify-site:
+    needs: deploy
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+      options: --ipc=host
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Verify the public Pages site
+        run: npm run test:browser
+        env:
+          TEST_URL: ${{ needs.deploy.outputs.page_url }}
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: public-pages-browser-evidence
+          path: test-results/
+          if-no-files-found: ignore
+          retention-days: 7
