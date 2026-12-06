@@ -68,6 +68,8 @@ npm run test:browser
 
 ## 项目贡献者
 
+完整署名见[项目贡献者记录](AUTHORS.md)。
+
 | [<img src="https://avatars.githubusercontent.com/u/87168098?s=96" width="72" alt="GZWSAMA">](https://github.com/GZWSAMA) | [<img src="https://avatars.githubusercontent.com/u/321021274?s=96" width="72" alt="chenhanning2026">](https://github.com/chenhanning2026) | [<img src="https://avatars.githubusercontent.com/u/205317756?s=96" width="72" alt="Daybreak-css">](https://github.com/Daybreak-css) |
 | :---: | :---: | :---: |
 | **[Zheng Geng](https://github.com/GZWSAMA)** | **[chenhanning2026](https://github.com/chenhanning2026)** | **[Daybreak-css](https://github.com/Daybreak-css)** |
