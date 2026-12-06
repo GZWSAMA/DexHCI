@@ -74,4 +74,4 @@ async function main(){
   const result={passed:true,scope:'Real MediaPipe on two public fixture images, scripted keyboard and four actual Rapier grasp/place cases. Not a human-camera study.',filter,grasps,warmModelTransfers:modelTransfers.length,externalRequests:external,missing,pageErrors:errors};
   fs.writeFileSync(path.join(out,'browser.json'),JSON.stringify(result,null,2));console.log('PASS responsive layout and warm reload without model transfer');
 }
-main().catch(e=>{console.error(e);process.exitCode=1;}).finally(async()=>{await browser?.close();server?.kill('SIGTERM');});
+main().catch(e=>{console.error(e);if(process.env.GITHUB_ACTIONS)console.error('::error::'+e.message.replace(/%/g,'%25').replace(/\r/g,'%0D').replace(/\n/g,'%0A'));process.exitCode=1;}).finally(async()=>{await browser?.close();server?.kill('SIGTERM');});

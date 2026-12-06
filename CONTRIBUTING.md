@@ -25,6 +25,8 @@ npm run test:browser
 
 Run `npm run analyze` when changing retargeting, calibration or filtering. Include the protocol and results, including regressions and limitations. Timings depend on the machine; deterministic geometric errors are the useful comparison.
 
+CI uses the official Playwright `v1.56.1-noble` container with preinstalled browsers. Keep its version aligned with the pinned `playwright` package when updating browser tooling. This avoids installing Linux browser dependencies separately on each hosted runner.
+
 ## Behavioral contracts
 
 - Camera input must retain continuous, individual joint targets. Do not reduce the camera path to an open/closed gesture switch.
