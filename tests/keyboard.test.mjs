@@ -1,0 +1,3 @@
+import assert from 'node:assert/strict';
+import {WristKeyboard} from '../web/keyboard-control.js';
+const k=new WristKeyboard();k.down('KeyD');assert.deepEqual(k.velocity(),{x:.12,y:0,z:0});k.down('ArrowRight');assert.equal(k.velocity().x,.12);k.down('KeyW');assert(Math.abs(Math.hypot(...Object.values(k.velocity()))-.12)<1e-12);k.down('ShiftLeft');assert(Math.abs(Math.hypot(...Object.values(k.velocity()))-.03)<1e-12);k.clear();assert.equal(Math.hypot(...Object.values(k.velocity())),0);k.down('KeyQ');assert.equal(k.velocity().y,-.12);k.down('KeyE');assert.equal(k.velocity().y,0);k.up('KeyQ');assert.equal(k.velocity().y,.12);k.up('KeyE');assert.equal(k.velocity().y,0);console.log('PASS: continuous vector, aliases, diagonals, precision, opposites and released keys');

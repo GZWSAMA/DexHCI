@@ -1,0 +1,30 @@
+name: Bug report
+description: Report a reproducible interaction, rendering or setup problem.
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Describe expected and actual behavior. Mention camera or manual mode.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the object, input sequence, and a screenshot if useful. Avoid private camera footage.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "Browser/version, OS, commit or demo URL"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Remove credentials and private information before sharing.
+      render: text

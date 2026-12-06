@@ -1,0 +1,18 @@
+* text=auto eol=lf
+*.glb binary
+*.task binary
+*.otf binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.mp4 binary
+
+
+# Preserve upstream asset bytes and their integrity manifests exactly.
+web/assets/** -text
+
+# Upstream license/notice files retain their original whitespace.
+licenses/** -text -whitespace
+web/assets/licenses/** -whitespace
+web/assets/robot-LICENSE.txt -whitespace
+LICENSE -whitespace

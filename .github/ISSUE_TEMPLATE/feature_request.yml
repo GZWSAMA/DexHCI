@@ -1,0 +1,16 @@
+name: Feature proposal
+description: Propose a concrete improvement to interaction or research.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior and how to evaluate it
+      description: A small example is often more useful than a long feature list.
+    validations:
+      required: true

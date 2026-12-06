@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>交互原理 · DexHCI</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="docs.css"></head><body>
+<header><a href="./"><strong>DexHCI</strong></a><a href="https://github.com/GZWSAMA/DexHCI">开源代码 ↗</a></header>
+<main><p class="eyebrow">DEXTEROUS HUMAN–COMPUTER INTERACTION</p><h1>手指表达姿态。<br>键盘决定位置。</h1><p class="lead">把灵巧操作分成两个容易理解的动作：镜头前的手控制关节，另一只手用键盘移动手腕。在浏览器里完成一次抓取、提起、移动与放下。</p>
+<div class="cards"><article class="card"><span>01 / CALIBRATE</span><b>张手标定</b><p>开启摄像头，让单手掌心朝向镜头。点击「开始标定」，保持稳定，等待成功提示。</p></article><article class="card"><span>02 / REACH & GRASP</span><b>对准掌心</b><p><kbd>WASD</kbd> 平移，<kbd>Q / E</kbd> 升降，<kbd>Shift</kbd> 慢速。绿色圆环表示掌心，轻轻弯曲手指握住立柱。</p></article><article class="card"><span>03 / LIFT & PLACE</span><b>向上拔出再放下</b><p>先抬高，让底端离开插槽，再移到中央篮子上方。张开手指，等待物体落稳后计数。</p></article></div>
+<h2>从摄像头到 22 个关节</h2><div class="flow">摄像头 → 21 个手部关键点 → 标定后的 16 组向量<br>数值重定向 → 22 个关节目标 → 时域滤波<br>接触约束与执行限速 → 120 Hz 仿真 → 画面反馈</div>
+<p>MediaPipe 在浏览器的工作线程内识别手部。重定向求解器利用机器人运动学与关节限制，连续匹配各组手部向量；各个手指可以表达不同姿态。键盘控制三个方向的平移，手腕保持侧向、拇指朝上的固定方向。</p>
+<h2>握紧之后，为什么关节会停住？</h2><p>摄像头持续更新你希望到达的关节姿态。执行层检查物体接触：受阻的关节停止继续闭合，未受阻的关节仍可跟随。张开手指时恢复运动并释放物体。这里区分「想要的姿态」和「实际执行的姿态」，使物体在掌中保持可见。</p><div class="note">抓握包含固定关节辅助，并非纯摩擦抓握模型。插槽限制立柱倾倒；拔出后解除导向。接触提示表示是否接触，不代表压力大小。</div>
+<h2>识别有误差，评估也有边界</h2><p>遮挡、手型差异、标定姿态和滤波延迟都会影响结果。合成可达目标上的数值拟合误差，不能直接代表真人摄像头的跟踪精度。开源仓库提供实际求解器、误差表格与可复现实验，并分开报告数值拟合、时序跟随和真实图片映射残差。</p><p><a href="https://github.com/GZWSAMA/DexHCI/blob/main/docs/evaluation.md">阅读定量分析与局限 ↗</a></p>
+<h2>本地处理与准备资源</h2><p>摄像头画面在本机浏览器内处理。页面会在后台准备模型和引擎；首次访问仍需从当前网站下载资源，校验后缓存，后续可复用。打开页面不会自动开启摄像头，开始控制前需要你授权。</p><p><a href="./">返回体验馆 →</a>　<a href="credits.html">模型与技术来源 →</a></p></main><footer>DexHCI · 开源的人机交互实验 · Independent project</footer></body></html>

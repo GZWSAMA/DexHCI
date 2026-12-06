@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use DexHCI, please cite this software and acknowledge its upstream components."
+type: software
+title: "DexHCI: Vision-based Human–Computer Interaction for Dexterous Hand Simulation"
+authors:
+  - family-names: Geng
+    given-names: Zheng
+version: 1.0.0
+date-released: 2026-12-06
+license: Apache-2.0
+repository-code: "https://github.com/GZWSAMA/DexHCI"
+url: "https://github.com/GZWSAMA/DexHCI"
+keywords:
+  - dexterous manipulation
+  - human-computer interaction
+  - hand retargeting
+  - browser simulation
+  - computer vision

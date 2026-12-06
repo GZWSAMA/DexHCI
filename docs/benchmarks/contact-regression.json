@@ -1,0 +1,7398 @@
+{
+  "scope": "Historical prototype contact-v14 scripted regression, retained as evidence; not the shorter standalone browser test and not a human study.",
+  "source_sha256": "087f3098329226d3ef813fc23c657825703c2015c72610709c5262894b74e084",
+  "passed": true,
+  "queryEquivalence": {
+    "counts": {
+      "0": 4,
+      "2": 4,
+      "9": 4,
+      "10": 4
+    },
+    "maxError": 1.4901161193847656e-08
+  },
+  "rows": [
+    {
+      "i": 0,
+      "initial": 0.8,
+      "closed": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -0.2300000041723249,
+          "y": 0.10599999874830257,
+          "z": 0.12999999527734793
+        },
+        "target": {
+          "x": -0.2300000041723249,
+          "y": 0.10599999874830257,
+          "z": 0.12999999527734793
+        },
+        "held": "cylinder",
+        "gripMode": "contact",
+        "heldIndex": 0,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599764436483383,
+              "z": 0.12999992072582245
+            },
+            "rotation": {
+              "x": -5.765072046415298e-07,
+              "y": -1.355282677195646e-07,
+              "z": -9.94948456956024e-10,
+              "w": 1
+            },
+            "velocity": {
+              "x": 3.406652043791425e-11,
+              "y": 3.565681777617513e-11,
+              "z": -2.111309044261489e-10
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": 0.08949253922246203,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "lifted": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -0.2300000041723249,
+          "y": 0.29999999961016777,
+          "z": 0.12999999527734793
+        },
+        "target": {
+          "x": -0.2300000041723249,
+          "y": 0.3,
+          "z": 0.12999999527734793
+        },
+        "held": "cylinder",
+        "gripMode": "contact",
+        "heldIndex": 0,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.2999976575374603,
+              "z": 0.12999992072582245
+            },
+            "rotation": {
+              "x": -5.765064656770846e-07,
+              "y": -1.3552828193041933e-07,
+              "z": -9.94887727756577e-10,
+              "w": 1
+            },
+            "velocity": {
+              "x": -3.0663714554311447e-19,
+              "y": -6.944364527861069e-10,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08949253922246203,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 1.231076129926123e-08,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "squeezed": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -0.2300000041723249,
+          "y": 0.29999999961016777,
+          "z": 0.12999999527734793
+        },
+        "target": {
+          "x": -0.2300000041723249,
+          "y": 0.29999999961016777,
+          "z": 0.12999999527734793
+        },
+        "held": "cylinder",
+        "gripMode": "contact",
+        "heldIndex": 0,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.2999976575374603,
+              "z": 0.12999992072582245
+            },
+            "rotation": {
+              "x": -5.765064656770846e-07,
+              "y": -1.3552828193041933e-07,
+              "z": -9.94887727756577e-10,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08949253922246203,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 1.231076129926123e-08,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "actual": [
+        0.7667330423990883,
+        0.3491,
+        1.05,
+        0,
+        0.8,
+        0.7206628163655598,
+        0,
+        0.7000651041666667,
+        0.6400000000000001,
+        0.7348279317220051,
+        0,
+        0.7333984375,
+        0.6400000000000001,
+        0.7,
+        0,
+        0.6705654144287109,
+        0.6400000000000001,
+        0.2618,
+        0.6391813913981119,
+        0,
+        0.6333333333333333,
+        0.6334113311767577
+      ],
+      "target": [
+        0.85,
+        0.3491,
+        1.05,
+        0,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        0.2618,
+        1.05,
+        0,
+        1.25,
+        0.8
+      ],
+      "targetPreserved": true,
+      "free": "pinky",
+      "freeFollows": true,
+      "selectiveHeld": 0,
+      "carried": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -1.4601976209018927e-09,
+          "y": 0.3199999998730263,
+          "z": 8.25329045120434e-10
+        },
+        "target": {
+          "x": 0,
+          "y": 0.32,
+          "z": 0
+        },
+        "held": "cylinder",
+        "gripMode": "contact",
+        "heldIndex": 0,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -1.4601969633432077e-09,
+              "y": 0.319997638463974,
+              "z": -7.37261984795623e-08
+            },
+            "rotation": {
+              "x": -5.765064656770846e-07,
+              "y": -1.3552828193041933e-07,
+              "z": -9.94887727756577e-10,
+              "w": 1
+            },
+            "velocity": {
+              "x": 1.0791618265670877e-08,
+              "y": -6.944364527861069e-10,
+              "z": -6.099610594390015e-09
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08949212632561361,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 7.025583559361689e-09,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "dropped": {
+        "active": true,
+        "limitedJoints": [],
+        "position": {
+          "x": -1.4601976209018927e-09,
+          "y": 0.3199999998730263,
+          "z": 8.25329045120434e-10
+        },
+        "target": {
+          "x": -1.4601976209018927e-09,
+          "y": 0.3199999998730263,
+          "z": 8.25329045120434e-10
+        },
+        "held": null,
+        "gripMode": null,
+        "heldIndex": -1,
+        "placed": 1,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": 0.0006780609837733209,
+              "y": 0.12999075651168823,
+              "z": 0.0001715529797365889
+            },
+            "rotation": {
+              "x": 0.0009072091779671609,
+              "y": -7.834925054339692e-05,
+              "z": -0.0034052811097353697,
+              "w": 0.9999938607215881
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": false,
+              "reason": "no-contact",
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 7.02558355936316e-09,
+              "fingers": 1
+            },
+            "placed": true,
+            "stable": 2.7916666666666594
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      }
+    },
+    {
+      "i": 0,
+      "initial": 1,
+      "closed": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -0.2300000041723249,
+          "y": 0.10599999874830257,
+          "z": 0.12999999527734793
+        },
+        "target": {
+          "x": -0.2300000041723249,
+          "y": 0.10599999874830257,
+          "z": 0.12999999527734793
+        },
+        "held": "cylinder",
+        "gripMode": "contact",
+        "heldIndex": 0,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": -2.2605865790392698e-10,
+              "y": -4.496429450995265e-09,
+              "z": -3.481227084378702e-09,
+              "w": 1
+            },
+            "velocity": {
+              "x": 2.3071790311579576e-10,
+              "y": 4.9158134160509626e-12,
+              "z": 4.2185199777833304e-11
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": 0.08876635711843202,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "lifted": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -0.2300000041723249,
+          "y": 0.29999999961016777,
+          "z": 0.12999999527734793
+        },
+        "target": {
+          "x": -0.2300000041723249,
+          "y": 0.3,
+          "z": 0.12999999527734793
+        },
+        "held": "cylinder",
+        "gripMode": "contact",
+        "heldIndex": 0,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.30000001192092896,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": -2.2649425390763867e-10,
+              "y": -4.496429450995265e-09,
+              "z": -3.4817193572678207e-09,
+              "w": 1
+            },
+            "velocity": {
+              "x": -1.3795438759585232e-20,
+              "y": -6.944410047005078e-10,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08876635711843202,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 1.231076129926123e-08,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "squeezed": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -0.2300000041723249,
+          "y": 0.29999999961016777,
+          "z": 0.12999999527734793
+        },
+        "target": {
+          "x": -0.2300000041723249,
+          "y": 0.29999999961016777,
+          "z": 0.12999999527734793
+        },
+        "held": "cylinder",
+        "gripMode": "contact",
+        "heldIndex": 0,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.30000001192092896,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": -2.2649425390763867e-10,
+              "y": -4.496429450995265e-09,
+              "z": -3.4817193572678207e-09,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08876635711843202,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 1.231076129926123e-08,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "actual": [
+        0.7667329152425127,
+        0.3491,
+        1.05,
+        0,
+        0.7999999999999999,
+        0.7025342305501302,
+        0,
+        0.7,
+        0.7001300811767578,
+        0.7333333333333333,
+        0,
+        0.7113062540690104,
+        0.7000651041666667,
+        0.694671885172526,
+        0,
+        0.6667317708333333,
+        0.6666666666666666,
+        0.2618,
+        0.6391813913981119,
+        0,
+        0.6333333333333333,
+        0.6333984375
+      ],
+      "target": [
+        0.85,
+        0.3491,
+        1.05,
+        0,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        0.2618,
+        1.05,
+        0,
+        1.25,
+        0.8
+      ],
+      "targetPreserved": true,
+      "free": "pinky",
+      "freeFollows": true,
+      "selectiveHeld": 0,
+      "carried": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -1.4601976209018927e-09,
+          "y": 0.3199999998730263,
+          "z": 8.25329045120434e-10
+        },
+        "target": {
+          "x": 0,
+          "y": 0.32,
+          "z": 0
+        },
+        "held": "cylinder",
+        "gripMode": "contact",
+        "heldIndex": 0,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -1.4601969633432077e-09,
+              "y": 0.3199999928474426,
+              "z": 7.796090439882164e-10
+            },
+            "rotation": {
+              "x": -2.2649425390763867e-10,
+              "y": -4.496429450995265e-09,
+              "z": -3.4817193572678207e-09,
+              "w": 1
+            },
+            "velocity": {
+              "x": 1.0791618265670877e-08,
+              "y": -6.944410047005078e-10,
+              "z": -6.099610594390015e-09
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.088766357118432,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 7.025583559361409e-09,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "dropped": {
+        "active": true,
+        "limitedJoints": [],
+        "position": {
+          "x": -1.4601976209018927e-09,
+          "y": 0.3199999998730263,
+          "z": 8.25329045120434e-10
+        },
+        "target": {
+          "x": -1.4601976209018927e-09,
+          "y": 0.3199999998730263,
+          "z": 8.25329045120434e-10
+        },
+        "held": null,
+        "gripMode": null,
+        "heldIndex": -1,
+        "placed": 1,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.00012775124923791736,
+              "y": 0.12999124825000763,
+              "z": -0.0006849213968962431
+            },
+            "rotation": {
+              "x": -0.0034580023493617773,
+              "y": -7.796681165928021e-05,
+              "z": 0.0005998943233862519,
+              "w": 0.9999939203262329
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": false,
+              "reason": "no-contact",
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 7.025583559361337e-09,
+              "fingers": 1
+            },
+            "placed": true,
+            "stable": 2.7916666666666594
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      }
+    },
+    {
+      "i": 1,
+      "initial": 0.8,
+      "closed": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": 0.2300000041723249,
+          "y": 0.09099999874830257,
+          "z": 0.12999999527734793
+        },
+        "target": {
+          "x": 0.2300000041723249,
+          "y": 0.09099999874830257,
+          "z": 0.12999999527734793
+        },
+        "held": "capsule",
+        "gripMode": "contact",
+        "heldIndex": 1,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23193997144699097,
+              "y": 0.10599790513515472,
+              "z": 0.13005590438842773
+            },
+            "rotation": {
+              "x": -3.705327955572102e-08,
+              "y": 8.9034649874975e-08,
+              "z": 5.054836194062773e-08,
+              "w": 1
+            },
+            "velocity": {
+              "x": 1.603373128711283e-10,
+              "y": -1.434535476518839e-11,
+              "z": 4.733844566340295e-11
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": 0.08943378781015822,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0.0019407731776364668,
+              "fingers": 4
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "lifted": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": 0.2300000041723249,
+          "y": 0.2999999994689535,
+          "z": 0.12999999527734793
+        },
+        "target": {
+          "x": 0.2300000041723249,
+          "y": 0.3,
+          "z": 0.12999999527734793
+        },
+        "held": "capsule",
+        "gripMode": "contact",
+        "heldIndex": 1,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23193997144699097,
+              "y": 0.31499791145324707,
+              "z": 0.13005590438842773
+            },
+            "rotation": {
+              "x": -3.705327600300734e-08,
+              "y": 8.9034649874975e-08,
+              "z": 5.054894813838473e-08,
+              "w": 1
+            },
+            "velocity": {
+              "x": -1.0500670755834012e-17,
+              "y": -6.944410047005078e-10,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08943378781015822,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0.0019407731776445384,
+              "fingers": 4
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "squeezed": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": 0.2300000041723249,
+          "y": 0.2999999994689535,
+          "z": 0.12999999527734793
+        },
+        "target": {
+          "x": 0.2300000041723249,
+          "y": 0.2999999994689535,
+          "z": 0.12999999527734793
+        },
+        "held": "capsule",
+        "gripMode": "contact",
+        "heldIndex": 1,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23193997144699097,
+              "y": 0.31499791145324707,
+              "z": 0.13005590438842773
+            },
+            "rotation": {
+              "x": -3.705327600300734e-08,
+              "y": 8.9034649874975e-08,
+              "z": 5.054894813838473e-08,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08943296784284856,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0.0019407731776445384,
+              "fingers": 4
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "actual": [
+        0.7617298126220702,
+        0.3491,
+        1.05,
+        0,
+        0.8,
+        0.7489929199218749,
+        0,
+        0.7000651041666667,
+        0.6400651041666668,
+        0.7914880116780598,
+        0,
+        0.7334634145100911,
+        0.6400651041666668,
+        0.7234568277994791,
+        0,
+        0.6780378977457683,
+        0.6400000000000001,
+        0.2618,
+        0.6690709431966145,
+        0,
+        0.6333984375,
+        0.6334884164706454
+      ],
+      "target": [
+        0.85,
+        0.3491,
+        1.05,
+        0,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        0.2618,
+        1.05,
+        0,
+        1.25,
+        0.8
+      ],
+      "targetPreserved": true,
+      "free": "pinky",
+      "freeFollows": true,
+      "selectiveHeld": 1,
+      "carried": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": 1.4601976211600217e-09,
+          "y": 0.3199999998730263,
+          "z": 8.253290452663384e-10
+        },
+        "target": {
+          "x": 0,
+          "y": 0.32,
+          "z": 0
+        },
+        "held": "capsule",
+        "gripMode": "contact",
+        "heldIndex": 1,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.0019399687880650163,
+              "y": 0.33499789237976074,
+              "z": 5.590993168880232e-05
+            },
+            "rotation": {
+              "x": -3.705327600300734e-08,
+              "y": 8.9034649874975e-08,
+              "z": 5.054894813838473e-08,
+              "w": 1
+            },
+            "velocity": {
+              "x": -1.0791618265670877e-08,
+              "y": -6.944410047005078e-10,
+              "z": -6.099610594390015e-09
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08943296784284854,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0.0019407732307293397,
+              "fingers": 4
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "dropped": {
+        "active": true,
+        "limitedJoints": [],
+        "position": {
+          "x": 1.4601976211600217e-09,
+          "y": 0.3199999998730263,
+          "z": 8.253290452663384e-10
+        },
+        "target": {
+          "x": 1.4601976211600217e-09,
+          "y": 0.3199999998730263,
+          "z": 8.253290452663384e-10
+        },
+        "held": null,
+        "gripMode": null,
+        "heldIndex": -1,
+        "placed": 1,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.001238783122971654,
+              "y": 0.12998917698860168,
+              "z": 0.00011552673095138744
+            },
+            "rotation": {
+              "x": 0.00025979577912949026,
+              "y": -8.14402083051391e-05,
+              "z": 0.0035423371009528637,
+              "w": 0.9999937415122986
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": false,
+              "reason": "no-contact",
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0.0019407732308341693,
+              "fingers": 1
+            },
+            "placed": true,
+            "stable": 2.783333333333326
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      }
+    },
+    {
+      "i": 1,
+      "initial": 1,
+      "closed": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": 0.2300000041723249,
+          "y": 0.09099999874830257,
+          "z": 0.12999999527734793
+        },
+        "target": {
+          "x": 0.2300000041723249,
+          "y": 0.09099999874830257,
+          "z": 0.12999999527734793
+        },
+        "held": "capsule",
+        "gripMode": "contact",
+        "heldIndex": 1,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.2315964251756668,
+              "y": 0.10599983483552933,
+              "z": 0.12943091988563538
+            },
+            "rotation": {
+              "x": 4.4808351907371646e-13,
+              "y": 4.945716687750068e-13,
+              "z": 3.999423370260047e-08,
+              "w": 1
+            },
+            "velocity": {
+              "x": 2.0917038934253895e-10,
+              "y": -6.1391651311193396e-12,
+              "z": 4.5342913451706934e-11
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": 0.08845462641543966,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0.0016948176291846086,
+              "fingers": 4
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "lifted": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": 0.2300000041723249,
+          "y": 0.2999999994689535,
+          "z": 0.12999999527734793
+        },
+        "target": {
+          "x": 0.2300000041723249,
+          "y": 0.3,
+          "z": 0.12999999527734793
+        },
+        "held": "capsule",
+        "gripMode": "contact",
+        "heldIndex": 1,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.2315964251756668,
+              "y": 0.31499984860420227,
+              "z": 0.12943091988563538
+            },
+            "rotation": {
+              "x": 0,
+              "y": 4.203895392974451e-45,
+              "z": 3.999556241751634e-08,
+              "w": 1
+            },
+            "velocity": {
+              "x": -2.0663631378113142e-18,
+              "y": -6.944410047005078e-10,
+              "z": 4.203895392974451e-45
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08845462641543966,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0.0016948176279729076,
+              "fingers": 4
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "squeezed": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": 0.2300000041723249,
+          "y": 0.2999999994689535,
+          "z": 0.12999999527734793
+        },
+        "target": {
+          "x": 0.2300000041723249,
+          "y": 0.2999999994689535,
+          "z": 0.12999999527734793
+        },
+        "held": "capsule",
+        "gripMode": "contact",
+        "heldIndex": 1,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.2315964251756668,
+              "y": 0.31499984860420227,
+              "z": 0.12943091988563538
+            },
+            "rotation": {
+              "x": 0,
+              "y": 4.203895392974451e-45,
+              "z": 3.999556241751634e-08,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08845462641543966,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0.0016948176279729076,
+              "fingers": 4
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "actual": [
+        0.6942184448242186,
+        0.3491,
+        1.05,
+        0,
+        0.7999999999999999,
+        0.7288500467936198,
+        0,
+        0.7001302083333334,
+        0.7,
+        0.7628980000813802,
+        0,
+        0.7333984375,
+        0.7166343688964842,
+        0.726120885213216,
+        0,
+        0.6690059661865234,
+        0.6666666666666666,
+        0.2618,
+        0.666601816813151,
+        0,
+        0.6333984375,
+        0.6334635416666667
+      ],
+      "target": [
+        0.85,
+        0.3491,
+        1.05,
+        0,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        0.2618,
+        1.05,
+        0,
+        1.25,
+        0.8
+      ],
+      "targetPreserved": true,
+      "free": "pinky",
+      "freeFollows": true,
+      "selectiveHeld": 1,
+      "carried": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": 1.4601976211600217e-09,
+          "y": 0.3199999998730263,
+          "z": 8.253290452663384e-10
+        },
+        "target": {
+          "x": 0,
+          "y": 0.32,
+          "z": 0
+        },
+        "held": "capsule",
+        "gripMode": "contact",
+        "heldIndex": 1,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.0015964225167408586,
+              "y": 0.33499982953071594,
+              "z": -0.0005690745892934501
+            },
+            "rotation": {
+              "x": 0,
+              "y": -1.401298464324817e-45,
+              "z": 3.999556241751634e-08,
+              "w": 1
+            },
+            "velocity": {
+              "x": -1.0791618265670877e-08,
+              "y": -6.944410047005078e-10,
+              "z": -6.099610594390015e-09
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08845462641543966,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0.0016948176876238007,
+              "fingers": 4
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "dropped": {
+        "active": true,
+        "limitedJoints": [],
+        "position": {
+          "x": 1.4601976211600217e-09,
+          "y": 0.3199999998730263,
+          "z": 8.253290452663384e-10
+        },
+        "target": {
+          "x": 1.4601976211600217e-09,
+          "y": 0.3199999998730263,
+          "z": 8.253290452663384e-10
+        },
+        "held": null,
+        "gripMode": null,
+        "heldIndex": -1,
+        "placed": 1,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.0009128007804974914,
+              "y": 0.12998953461647034,
+              "z": -0.0004929931019432843
+            },
+            "rotation": {
+              "x": 0.00034229987068101764,
+              "y": -8.016525680432096e-05,
+              "z": 0.0034522749483585358,
+              "w": 0.9999940395355225
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": false,
+              "reason": "no-contact",
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0.0016948176876238007,
+              "fingers": 1
+            },
+            "placed": true,
+            "stable": 2.783333333333326
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      }
+    },
+    {
+      "i": 2,
+      "initial": 0.8,
+      "closed": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -0.2300000041723249,
+          "y": 0.10599999874830257,
+          "z": -0.1599999963780018
+        },
+        "target": {
+          "x": -0.2300000041723249,
+          "y": 0.10599999874830257,
+          "z": -0.1599999963780018
+        },
+        "held": "hex",
+        "gripMode": "contact",
+        "heldIndex": 2,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 5.78513636995126e-09,
+              "y": 9.089751173974037e-09,
+              "z": 4.423349864168813e-08,
+              "w": 1
+            },
+            "velocity": {
+              "x": 2.2135117350163824e-10,
+              "y": 1.0114310083908506e-10,
+              "z": -1.1558995947902329e-12
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": 0.08930996621033933,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "lifted": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -0.2300000041723249,
+          "y": 0.29999999961016777,
+          "z": -0.1599999963780018
+        },
+        "target": {
+          "x": -0.2300000041723249,
+          "y": 0.3,
+          "z": -0.1599999963780018
+        },
+        "held": "hex",
+        "gripMode": "contact",
+        "heldIndex": 2,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.30000001192092896,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 5.785045331663241e-09,
+              "y": 9.089748509438778e-09,
+              "z": 4.4233477325406056e-08,
+              "w": 1
+            },
+            "velocity": {
+              "x": -7.432261644361419e-18,
+              "y": -6.815501496504339e-10,
+              "z": 7.281372113308018e-19
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08930996621033933,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 1.231076129926123e-08,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "squeezed": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -0.2300000041723249,
+          "y": 0.29999999961016777,
+          "z": -0.1599999963780018
+        },
+        "target": {
+          "x": -0.2300000041723249,
+          "y": 0.29999999961016777,
+          "z": -0.1599999963780018
+        },
+        "held": "hex",
+        "gripMode": "contact",
+        "heldIndex": 2,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.30000001192092896,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 5.785045331663241e-09,
+              "y": 9.089748509438778e-09,
+              "z": 4.4233477325406056e-08,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08930914626559887,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 1.231076129926123e-08,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "actual": [
+        0.7726459503173829,
+        0.3491,
+        1.05,
+        0,
+        0.8,
+        0.7333333333333333,
+        0,
+        0.7000651041666667,
+        0.6400651041666668,
+        0.750357437133789,
+        0,
+        0.7333333333333333,
+        0.6400651041666668,
+        0.7003899892171224,
+        0,
+        0.6938921610514323,
+        0.6400000000000001,
+        0.2618,
+        0.6625731150309244,
+        0,
+        0.6333333333333333,
+        0.6334633127848307
+      ],
+      "target": [
+        0.85,
+        0.3491,
+        1.05,
+        0,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        0.2618,
+        1.05,
+        0,
+        1.25,
+        0.8
+      ],
+      "targetPreserved": true,
+      "free": "pinky",
+      "freeFollows": true,
+      "selectiveHeld": 2,
+      "carried": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -1.9126221194931503e-09,
+          "y": 0.319999999833685,
+          "z": -1.3305196810436049e-09
+        },
+        "target": {
+          "x": 0,
+          "y": 0.32,
+          "z": 0
+        },
+        "held": "hex",
+        "gripMode": "contact",
+        "heldIndex": 2,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -1.9126220607290634e-09,
+              "y": 0.3199999928474426,
+              "z": -1.376238678574282e-09
+            },
+            "rotation": {
+              "x": 5.785045331663241e-09,
+              "y": 9.089748509438778e-09,
+              "z": 4.4233477325406056e-08,
+              "w": 1
+            },
+            "velocity": {
+              "x": 1.4135263626258165e-08,
+              "y": -6.815501496504339e-10,
+              "z": 9.83322046010926e-09
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08930914626559887,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 6.986242251372257e-09,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "dropped": {
+        "active": true,
+        "limitedJoints": [],
+        "position": {
+          "x": -1.9126221194931503e-09,
+          "y": 0.319999999833685,
+          "z": -1.3305196810436049e-09
+        },
+        "target": {
+          "x": -1.9126221194931503e-09,
+          "y": 0.319999999833685,
+          "z": -1.3305196810436049e-09
+        },
+        "held": null,
+        "gripMode": null,
+        "heldIndex": -1,
+        "placed": 1,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.0006888380157761276,
+              "y": 0.1299917995929718,
+              "z": 0.00012062636233167723
+            },
+            "rotation": {
+              "x": 0.0005626908387057483,
+              "y": -7.404048665193841e-05,
+              "z": 0.003479121485725045,
+              "w": 0.9999938607215881
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": false,
+              "reason": "no-contact",
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 6.986242251372233e-09,
+              "fingers": 1
+            },
+            "placed": true,
+            "stable": 2.7916666666666594
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      }
+    },
+    {
+      "i": 2,
+      "initial": 1,
+      "closed": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -0.2300000041723249,
+          "y": 0.10599999874830257,
+          "z": -0.1599999963780018
+        },
+        "target": {
+          "x": -0.2300000041723249,
+          "y": 0.10599999874830257,
+          "z": -0.1599999963780018
+        },
+        "held": "hex",
+        "gripMode": "contact",
+        "heldIndex": 2,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.2300000637769699,
+              "y": 0.10599930584430695,
+              "z": -0.16000010073184967
+            },
+            "rotation": {
+              "x": 2.107118035610256e-08,
+              "y": -7.77312379796058e-06,
+              "z": -5.920052785768348e-07,
+              "w": 1
+            },
+            "velocity": {
+              "x": 2.014450828369263e-10,
+              "y": 1.0207744371992789e-10,
+              "z": 3.088020117392176e-11
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": 0.08831050252830208,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "lifted": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -0.2300000041723249,
+          "y": 0.29999999961016777,
+          "z": -0.1599999963780018
+        },
+        "target": {
+          "x": -0.2300000041723249,
+          "y": 0.3,
+          "z": -0.1599999963780018
+        },
+        "held": "hex",
+        "gripMode": "contact",
+        "heldIndex": 2,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.2300000637769699,
+              "y": 0.29999932646751404,
+              "z": -0.16000010073184967
+            },
+            "rotation": {
+              "x": 2.1071112854542662e-08,
+              "y": -7.77312379796058e-06,
+              "z": -5.920037438045256e-07,
+              "w": 1
+            },
+            "velocity": {
+              "x": 1.6873587170553267e-16,
+              "y": -6.815501496504339e-10,
+              "z": 3.821571121272538e-18
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08831050252830208,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 1.976134189618506e-08,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "squeezed": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -0.2300000041723249,
+          "y": 0.29999999961016777,
+          "z": -0.1599999963780018
+        },
+        "target": {
+          "x": -0.2300000041723249,
+          "y": 0.29999999961016777,
+          "z": -0.1599999963780018
+        },
+        "held": "hex",
+        "gripMode": "contact",
+        "heldIndex": 2,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.2300000637769699,
+              "y": 0.29999932646751404,
+              "z": -0.16000010073184967
+            },
+            "rotation": {
+              "x": 2.1071112854542662e-08,
+              "y": -7.77312379796058e-06,
+              "z": -5.920037438045256e-07,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08831050252830208,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 1.976134189618506e-08,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "actual": [
+        0.7726458231608072,
+        0.3491,
+        1.05,
+        0,
+        0.7999999999999999,
+        0.7201430002848307,
+        0,
+        0.7,
+        0.7001300811767578,
+        0.7333333333333333,
+        0,
+        0.7333333333333333,
+        0.7201430002848307,
+        0.7017547607421876,
+        0,
+        0.684405517578125,
+        0.6666666666666666,
+        0.2618,
+        0.6625731150309244,
+        0,
+        0.6333333333333333,
+        0.6334634145100911
+      ],
+      "target": [
+        0.85,
+        0.3491,
+        1.05,
+        0,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        0.2618,
+        1.05,
+        0,
+        1.25,
+        0.8
+      ],
+      "targetPreserved": true,
+      "free": "pinky",
+      "freeFollows": true,
+      "selectiveHeld": 2,
+      "carried": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": -1.9126221194931503e-09,
+          "y": 0.319999999833685,
+          "z": -1.3305196810436049e-09
+        },
+        "target": {
+          "x": 0,
+          "y": 0.32,
+          "z": 0
+        },
+        "held": "hex",
+        "gripMode": "contact",
+        "heldIndex": 2,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -6.151725528980023e-08,
+              "y": 0.3199993073940277,
+              "z": -1.0568436437097262e-07
+            },
+            "rotation": {
+              "x": 2.1071112854542662e-08,
+              "y": -7.77312379796058e-06,
+              "z": -5.920037438045256e-07,
+              "w": 1
+            },
+            "velocity": {
+              "x": 1.4135263626258165e-08,
+              "y": -6.815501496504339e-10,
+              "z": 9.83322046010926e-09
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08831050252830208,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 4.6433834571309875e-10,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "dropped": {
+        "active": true,
+        "limitedJoints": [],
+        "position": {
+          "x": -1.9126221194931503e-09,
+          "y": 0.319999999833685,
+          "z": -1.3305196810436049e-09
+        },
+        "target": {
+          "x": -1.9126221194931503e-09,
+          "y": 0.319999999833685,
+          "z": -1.3305196810436049e-09
+        },
+        "held": null,
+        "gripMode": null,
+        "heldIndex": -1,
+        "placed": 1,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.000692209810949862,
+              "y": 0.12999168038368225,
+              "z": -1.6173387848539278e-05
+            },
+            "rotation": {
+              "x": -0.00012697464262600988,
+              "y": -8.013656042749062e-05,
+              "z": 0.0034854228142648935,
+              "w": 0.9999939799308777
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": false,
+              "reason": "no-contact",
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 4.6433834556859335e-10,
+              "fingers": 1
+            },
+            "placed": true,
+            "stable": 2.7916666666666594
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      }
+    },
+    {
+      "i": 3,
+      "initial": 0.8,
+      "closed": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP"
+        ],
+        "position": {
+          "x": 0.2300000041723249,
+          "y": 0.09099999874830257,
+          "z": -0.1599999963780018
+        },
+        "target": {
+          "x": 0.2300000041723249,
+          "y": 0.09099999874830257,
+          "z": -0.1599999963780018
+        },
+        "held": "bead",
+        "gripMode": "contact",
+        "heldIndex": 3,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000001907348633,
+              "y": 0.1059967651963234,
+              "z": -0.1600000560283661
+            },
+            "rotation": {
+              "x": -4.6821244836792175e-07,
+              "y": -1.3150165614206344e-06,
+              "z": 1.9729372979782056e-07,
+              "w": 1
+            },
+            "velocity": {
+              "x": -5.186654578048788e-11,
+              "y": -1.1162581275980799e-10,
+              "z": -2.0292095781471176e-10
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": 0.08922443096146315,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "lifted": {
+        "active": true,
+        "limitedJoints": [
+          "right_thumb_CMC_FE",
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP"
+        ],
+        "position": {
+          "x": 0.2300000041723249,
+          "y": 0.2999999994689535,
+          "z": -0.1599999963780018
+        },
+        "target": {
+          "x": 0.2300000041723249,
+          "y": 0.3,
+          "z": -0.1599999963780018
+        },
+        "held": "bead",
+        "gripMode": "contact",
+        "heldIndex": 3,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000001907348633,
+              "y": 0.31499677896499634,
+              "z": -0.1600000560283661
+            },
+            "rotation": {
+              "x": -4.682106009568088e-07,
+              "y": -1.3150165614206344e-06,
+              "z": 1.9729316136363195e-07,
+              "w": 1
+            },
+            "velocity": {
+              "x": 4.8439617261766496e-17,
+              "y": -6.944380070983414e-10,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08922443096146315,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 1.3048021996198145e-08,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "squeezed": {
+        "active": true,
+        "limitedJoints": [
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": 0.2300000041723249,
+          "y": 0.2999999994689535,
+          "z": -0.1599999963780018
+        },
+        "target": {
+          "x": 0.2300000041723249,
+          "y": 0.2999999994689535,
+          "z": -0.1599999963780018
+        },
+        "held": "bead",
+        "gripMode": "contact",
+        "heldIndex": 3,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000001907348633,
+              "y": 0.31499677896499634,
+              "z": -0.1600000560283661
+            },
+            "rotation": {
+              "x": -4.682106009568088e-07,
+              "y": -1.3150165614206344e-06,
+              "z": 1.9729316136363195e-07,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08911873720140555,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 1.3048021996198145e-08,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "actual": [
+        0.85,
+        0.3491,
+        1.05,
+        0,
+        0.8,
+        0.7376219431559244,
+        0,
+        0.7333984375,
+        0.6400000000000001,
+        0.7402860005696614,
+        0,
+        0.7333333333333333,
+        0.6564393107096356,
+        0.7,
+        0,
+        0.6703704833984374,
+        0.640130081176758,
+        0.2618,
+        0.634762954711914,
+        0,
+        0.6333333333333333,
+        0.6400651041666668
+      ],
+      "target": [
+        0.85,
+        0.3491,
+        1.05,
+        0,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        0.2618,
+        1.05,
+        0,
+        1.25,
+        0.8
+      ],
+      "targetPreserved": true,
+      "free": "pinky",
+      "freeFollows": true,
+      "selectiveHeld": 3,
+      "carried": {
+        "active": true,
+        "limitedJoints": [
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": 1.9126221198290444e-09,
+          "y": 0.319999999833685,
+          "z": -1.3305196812772757e-09
+        },
+        "target": {
+          "x": 0,
+          "y": 0.32,
+          "z": 0
+        },
+        "held": "bead",
+        "gripMode": "contact",
+        "heldIndex": 3,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 1.681378414275514e-08,
+              "y": 0.33499675989151,
+              "z": -6.098087368400229e-08
+            },
+            "rotation": {
+              "x": -4.682106009568088e-07,
+              "y": -1.3150165614206344e-06,
+              "z": 1.9729316136363195e-07,
+              "w": 1
+            },
+            "velocity": {
+              "x": -1.4135263626258165e-08,
+              "y": -6.944380070983414e-10,
+              "z": 9.83322046010926e-09
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08911873720140555,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 6.390195816949306e-09,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "dropped": {
+        "active": true,
+        "limitedJoints": [],
+        "position": {
+          "x": 1.9126221198290444e-09,
+          "y": 0.319999999833685,
+          "z": -1.3305196812772757e-09
+        },
+        "target": {
+          "x": 1.9126221198290444e-09,
+          "y": 0.319999999833685,
+          "z": -1.3305196812772757e-09
+        },
+        "held": null,
+        "gripMode": null,
+        "heldIndex": -1,
+        "placed": 1,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": -0.00034101397613994777,
+              "y": 0.1299840211868286,
+              "z": -0.0006325870053842664
+            },
+            "rotation": {
+              "x": -0.0032173790968954563,
+              "y": -8.714955038158223e-05,
+              "z": 0.0016877136658877134,
+              "w": 0.9999934434890747
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": false,
+              "reason": "no-contact",
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 6.3901958169419e-09,
+              "fingers": 1
+            },
+            "placed": true,
+            "stable": 2.783333333333326
+          }
+        ]
+      }
+    },
+    {
+      "i": 3,
+      "initial": 1,
+      "closed": {
+        "active": true,
+        "limitedJoints": [
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": 0.2300000041723249,
+          "y": 0.09099999874830257,
+          "z": -0.1599999963780018
+        },
+        "target": {
+          "x": 0.2300000041723249,
+          "y": 0.09099999874830257,
+          "z": -0.1599999963780018
+        },
+        "held": "bead",
+        "gripMode": "contact",
+        "heldIndex": 3,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10600002855062485,
+              "z": -0.1600000411272049
+            },
+            "rotation": {
+              "x": -2.5156990091090847e-07,
+              "y": 4.0449197058478603e-07,
+              "z": 1.0562234109556812e-07,
+              "w": 1
+            },
+            "velocity": {
+              "x": -2.972011872715008e-11,
+              "y": -1.2270179317042107e-10,
+              "z": -2.0621401808362805e-10
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": 0.08847119036802636,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 0,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "lifted": {
+        "active": true,
+        "limitedJoints": [
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": 0.2300000041723249,
+          "y": 0.2999999994689535,
+          "z": -0.1599999963780018
+        },
+        "target": {
+          "x": 0.2300000041723249,
+          "y": 0.3,
+          "z": -0.1599999963780018
+        },
+        "held": "bead",
+        "gripMode": "contact",
+        "heldIndex": 3,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.3150000274181366,
+              "z": -0.1600000411272049
+            },
+            "rotation": {
+              "x": -2.5156967353723303e-07,
+              "y": 4.0449197058478603e-07,
+              "z": 1.056224618878332e-07,
+              "w": 1
+            },
+            "velocity": {
+              "x": -1.3195071394111671e-18,
+              "y": -6.944401165220881e-10,
+              "z": 8.074949547451844e-18
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08847119036802636,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 1.8531391976495115e-09,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "squeezed": {
+        "active": true,
+        "limitedJoints": [
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": 0.2300000041723249,
+          "y": 0.2999999994689535,
+          "z": -0.1599999963780018
+        },
+        "target": {
+          "x": 0.2300000041723249,
+          "y": 0.2999999994689535,
+          "z": -0.1599999963780018
+        },
+        "held": "bead",
+        "gripMode": "contact",
+        "heldIndex": 3,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.3150000274181366,
+              "z": -0.1600000411272049
+            },
+            "rotation": {
+              "x": -2.5156967353723303e-07,
+              "y": 4.0449197058478603e-07,
+              "z": 1.056224618878332e-07,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08847119036802636,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 1.8531391976495115e-09,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "actual": [
+        0.85,
+        0.3491,
+        1.05,
+        0,
+        0.7999999999999999,
+        0.7333984375,
+        0,
+        0.7226771036783853,
+        0.7,
+        0.7333333333333333,
+        0,
+        0.7245614369710286,
+        0.7000651041666667,
+        0.695581563313802,
+        0,
+        0.6666666666666666,
+        0.6667317708333333,
+        0.2618,
+        0.6334634145100911,
+        0,
+        0.6333333333333333,
+        0.6452892303466796
+      ],
+      "target": [
+        0.85,
+        0.3491,
+        1.05,
+        0,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        1.05,
+        0,
+        1.25,
+        0.8,
+        0.2618,
+        1.05,
+        0,
+        1.25,
+        0.8
+      ],
+      "targetPreserved": true,
+      "free": "pinky",
+      "freeFollows": true,
+      "selectiveHeld": 3,
+      "carried": {
+        "active": true,
+        "limitedJoints": [
+          "right_index_MCP_FE",
+          "right_index_PIP",
+          "right_index_DIP",
+          "right_middle_MCP_FE",
+          "right_middle_PIP",
+          "right_middle_DIP",
+          "right_ring_MCP_FE",
+          "right_ring_PIP",
+          "right_ring_DIP",
+          "right_pinky_MCP_FE",
+          "right_pinky_PIP",
+          "right_pinky_DIP"
+        ],
+        "position": {
+          "x": 1.9126221198290444e-09,
+          "y": 0.319999999833685,
+          "z": -1.3305196812772757e-09
+        },
+        "target": {
+          "x": 0,
+          "y": 0.32,
+          "z": 0
+        },
+        "held": "bead",
+        "gripMode": "contact",
+        "heldIndex": 3,
+        "placed": 0,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": 1.9126220607290634e-09,
+              "y": 0.33500000834465027,
+              "z": -4.607972314829567e-08
+            },
+            "rotation": {
+              "x": -2.5156967353723303e-07,
+              "y": 4.0449197058478603e-07,
+              "z": 1.056224618878332e-07,
+              "w": 1
+            },
+            "velocity": {
+              "x": -1.4135263626258165e-08,
+              "y": -6.944401720332394e-10,
+              "z": 9.83322046010926e-09
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": 0.08847119036802636,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": true,
+              "reason": null,
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 2.1291357010788662e-08,
+              "fingers": 5
+            },
+            "placed": false,
+            "stable": 0
+          }
+        ]
+      },
+      "dropped": {
+        "active": true,
+        "limitedJoints": [],
+        "position": {
+          "x": 1.9126221198290444e-09,
+          "y": 0.319999999833685,
+          "z": -1.3305196812772757e-09
+        },
+        "target": {
+          "x": 1.9126221198290444e-09,
+          "y": 0.319999999833685,
+          "z": -1.3305196812772757e-09
+        },
+        "held": null,
+        "gripMode": null,
+        "heldIndex": -1,
+        "placed": 1,
+        "completed": false,
+        "attempts": 0,
+        "keys": [],
+        "basket": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "socketPositions": [
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": 0.12999999523162842
+          },
+          {
+            "x": -0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          },
+          {
+            "x": 0.23000000417232513,
+            "y": 0,
+            "z": -0.1599999964237213
+          }
+        ],
+        "pegs": [
+          {
+            "type": "cylinder",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "capsule",
+            "position": {
+              "x": 0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": 0.12999999523162842
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "hex",
+            "position": {
+              "x": -0.23000000417232513,
+              "y": 0.10599999874830246,
+              "z": -0.1599999964237213
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": true,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": null,
+            "placed": false,
+            "stable": 0
+          },
+          {
+            "type": "bead",
+            "position": {
+              "x": -0.0006287849391810596,
+              "y": 0.12998637557029724,
+              "z": -6.198660412337631e-05
+            },
+            "rotation": {
+              "x": -0.00036226309021003544,
+              "y": -9.07517023733817e-05,
+              "z": 0.003175486112013459,
+              "w": 0.9999949336051941
+            },
+            "velocity": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "docked": false,
+            "releaseClearance": false,
+            "gripSpan": null,
+            "regripBlocked": false,
+            "protection": {
+              "accepted": false,
+              "reason": "no-contact",
+              "initialDepth": 0,
+              "depth": 0,
+              "correction": 0,
+              "drift": 2.1291357010788662e-08,
+              "fingers": 1
+            },
+            "placed": true,
+            "stable": 2.783333333333326
+          }
+        ]
+      }
+    }
+  ],
+  "originalIntegration": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "heldSteps": 9582,
+  "maxDepth": 0.0003686929994728416,
+  "steps": 24582,
+  "totalMs": 61032.50000464916,
+  "meanMs": 2.482812627314668,
+  "errors": []
+}

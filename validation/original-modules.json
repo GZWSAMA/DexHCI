@@ -1,0 +1,23 @@
+{
+  "description": "SHA256 of inherited, unchanged production control/retargeting modules at open-source preparation. Build/bootstrap source packaging is separate.",
+  "files": {
+    "web/calibration.js": "2b1d171b61cad8c1d84ef77c168ff2d1da663ae0f5ed798e2d57c5957e6a21a7",
+    "web/challenge.js": "f2f208cf3563c5a1a586d3838713cdcd02a293b7420347722ae38162bb59a6f9",
+    "web/scene-assets.js": "644785d837b51128a3a8f0ea076c1d3f4cd085746f6181770a3d02c223b361e3",
+    "web/startup-assets.js": "58bbdf2d0abe50e46b952dae253a106813b8a29a6d27c9bd9d17b3a54ce813dd",
+    "web/tracking-worker.js": "eedf894984da64c85b0712e6974b9b545a4e9fdcafa5dd7341e346ca149ce74e",
+    "web/app.js": "587483fba27837979ba923adc269074a93565c4102a378b860d952abf4beca7d",
+    "web/camera-controller.js": "b7cd157d475176b0ebab7b08f57ac4c05a465235ff9ed54442be6d7799ddff53",
+    "web/contact-joints.js": "5eeba9ebd79bdee08175503826061b81beefcdbaa3486e6c6199803d207d3bf4",
+    "web/experience.js": "1cb259e495b62e8354a34e9ae631782ed1b88ac80527d0d1481572d9599b0077",
+    "web/fruits.js": "b57f42c20ffa1d3d6be58f2c659dbecb2cede4af75fdb3d49d872a404d337b2f",
+    "web/keyboard-control.js": "938a10ae574af6d1d6d7e97198b7ce6fd4477d9b828513b16f202585cdeba06a",
+    "web/kinematics.js": "a9047122f5ec5fa610f9fa81af481a6b07cc107efaa556f4629d62024eea6a5d",
+    "web/pegs.js": "bb2d91971bcf4cd8f43f32e20a1ad5c1915c8de720687227ac2d59c939b4625e",
+    "web/penetration-guard.js": "59f19cec71b6cc6bf101935a267e3d13b5437f836908a9aeb808ae8545f87bb0",
+    "web/pick-place.js": "0e4f98f9e62fcf582e06803e5c8177e1c156e3db3a827e08fee356c1fdbc0ae3",
+    "web/startup-bootstrap.js": "eff60c533513bf3ff5824101cad8bdd2e0cc5116b0b1be8e6fe35974b03e2cba",
+    "web/tracking-bootstrap-source.js": "b2f5948980956236f1ddbab8157817d7aebacc6eb23f9e0470daaed00d755710",
+    "web/vision-loader.js": "3eb5be31a86827a8d302db9aa3778bd5dfac263a5e43f438328632862986716a"
+  }
+}

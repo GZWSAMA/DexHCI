@@ -1,0 +1,32 @@
+{
+  "description": "Distributed source asset SHA256, before build-time compression or chunking. See THIRD_PARTY_NOTICES.md for provenance.",
+  "files": {
+    "web/assets/fixtures/right_hands.jpg": "4b5134daa4cb60465535239535f9f74c2842aba3aa5fd30bf04ef5678f93d87f",
+    "web/assets/fixtures/thumb_up.jpg": "5d673c081ab13b8a1812269ff57047066f9c33c07db5f4178089e8cb3fdc0291",
+    "web/assets/fonts/playground-v6.otf": "b74941c23447bae300fe3cba4ebbe10386fb8154ea052fca3bd4c03f268486e1",
+    "web/assets/fonts/ui-camera-v2.otf": "3ec09d5efcf6f9b4191ce19df0733dd25aade1448fe8ca76fbc0615c1c565fdc",
+    "web/assets/hand-colliders-v8.json": "8386da50086c1fb823c0ee2cda972b879561b987c9d399c8bbb2391a7b2cab75",
+    "web/assets/hand_landmarker.task": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+    "web/assets/licenses/apache-2.0.txt": "4aebac419159680b252a57ac53157ff90262a709f4c681e2d8c7a10f28341225",
+    "web/assets/licenses/noto.txt": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+    "web/assets/licenses/sharpa-NOTICE.txt": "bee17b99ba47b327197e75f2d62e3fadbff246f6e4b84e15550afe12fbd2f3d6",
+    "web/assets/licenses/sharpa-model.txt": "f6a348fca3d77ddf60e66a3288b060e09b12afdebeabc6fc490b272ecfa10e43",
+    "web/assets/licenses/sharpa-vision.txt": "4aebac419159680b252a57ac53157ff90262a709f4c681e2d8c7a10f28341225",
+    "web/assets/licenses/three.txt": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+    "web/assets/meshes/DP_Visual_HB1_TH.glb": "d7cb55c3eb22b1036442c4b521de99add8b2c7c18e019ec2d33922999ccfc971",
+    "web/assets/meshes/DP_visual_HB1_4F.glb": "f784960ae6bc8a594eccae5ff36b5bc7a66388de0c9c98c979347614f7d25f5c",
+    "web/assets/meshes/elastomer_HB1_4F.glb": "0a7da5aea4490d0639856d2d85c0f734d90958be4b2ef66361f74630e18f7815",
+    "web/assets/meshes/elastomer_HB1_TH.glb": "04352c109da0de62fa8a3e07b3b7144c95ccf1524e5ba2cd491d6bc07e24041d",
+    "web/assets/meshes/right_MCP_VL_visual.glb": "8955b02cd4009793fe6a62e232a92974fc73ac33e32f5b14eeb84c62ed9b8d7f",
+    "web/assets/meshes/right_MP_visual.glb": "7d7e98737e0975ba331a852e510b5a745cd81e6d3975c2a179d836fa2b812396",
+    "web/assets/meshes/right_PP_visual.glb": "0361c2582a54b3e1677f3394cedc6cc42ad72398f370771abef03a12c0a03df3",
+    "web/assets/meshes/right_hand_C_MC_visual.glb": "e585acf110f1be1fa548a2606e3c9867e64b0c381c7be7f24560bea651510c0d",
+    "web/assets/meshes/right_pinky_MC_visual.glb": "aed569418d6555bdfe26ba590edeedffd2bed434aaf4dd11fef561eb19d1639c",
+    "web/assets/meshes/right_thumb_CMC_VL_visual.glb": "5da8001360d47bcf571c69c0d2bf7f97e681cfb0cd690619107ce2f9881a4b2c",
+    "web/assets/meshes/right_thumb_MCP_VL_visual.glb": "49db54427f5c184ff6a478cf53b909e359977822ab014d8856c18e9fc5211314",
+    "web/assets/meshes/right_thumb_MC_visual.glb": "fee7d922ec7ebb4756220803727eeaabf37c5b7c72cb93f30f65c680114c841d",
+    "web/assets/meshes/right_thumb_PP_visual.glb": "310ad8d7154e2c51d003c754e93ef517c679e5f3fc7e0ea0111981a5c280e1d9",
+    "web/assets/robot-LICENSE.txt": "4aebac419159680b252a57ac53157ff90262a709f4c681e2d8c7a10f28341225",
+    "web/assets/robot.json": "f7a5974b1fc0d34d018418cd51677f21f242e4e0106658700d0b31e628030636"
+  }
+}

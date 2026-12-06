@@ -1,0 +1,11 @@
+DexHCI — Dexterous Human–Computer Interaction
+Copyright 2026 Zheng Geng and DexHCI contributors
+
+This distribution includes modified representations of Sharpa robot assets
+and configuration derived from the Sharpa vision retargeting SDK.
+Copyright 2025–2026 Sharpa Group. Licensed under Apache-2.0.
+The upstream notice is retained at licenses/sharpa-NOTICE.txt.
+
+Third-party software, pretrained models, sample images and fonts retain
+their respective copyrights and licenses. See THIRD_PARTY_NOTICES.md.
+DexHCI is an independent project and is not an official Sharpa product.

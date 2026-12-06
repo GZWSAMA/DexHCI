@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f2ed"><meta name="description" content="一枚摄像头，一只 Sharpa 灵巧手。在浏览器里移动手腕，从插槽拔出立柱，收进中央篮子。"><title>DexHCI · 视觉驱动的灵巧手人机交互</title><!-- DEXHCI_BOOTSTRAP --><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css?v=20261204-6"><link rel="stylesheet" href="camera.css?v=20261204-6"><link rel="stylesheet" href="playground.css?v=20261205-13"><script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/jsm/"}}</script></head>
+<body data-theme="warm">
+<header><a class="brand" href="./"><span class="brand-icon">⌁</span><b>DexHCI<span>DEXTEROUS HUMAN–COMPUTER INTERACTION</span></b></a><nav><a class="nav-active" href="#lab">体验馆</a><a href="#how">怎么玩</a><a href="guide.html">探索原理 ↗</a></nav><span class="header-note"><i class="dot"></i> 一枚摄像头，就能开始</span></header>
+<main>
+<section class="intro"><div><p class="eyebrow">A LITTLE PLAY. A HUMAN TOUCH.</p><h1>把一点乐趣，<em>握在手里。</em></h1><p class="subtitle">让 Sharpa 跟随你的手。侧向握住立柱，从插槽拔出，再收进中央篮子。</p></div><div class="intro-mark"><span>3D</span><p>键盘移动<br>手指跟随</p><i>✳</i></div></section>
+<section id="lab" class="lab">
+<div class="experience-bar"><div class="experience-tabs" role="tablist" aria-label="体验模式"><button role="tab" aria-selected="true" id="pickTab" class="active" aria-controls="taskPanel"><span>01</span> 立柱收纳</button><button role="tab" aria-selected="false" id="challengeTab" aria-controls="taskPanel"><span>02</span> 掌心护球</button><button role="tab" aria-selected="false" id="observeTab" aria-controls="taskPanel"><span>03</span> 接触观察</button></div><div class="theme-picker" role="group" aria-label="场景风格"><button class="selected" data-theme="warm" title="温暖玩具桌" aria-label="温暖玩具桌" aria-pressed="true"></button><button data-theme="lab" title="精密实验台" aria-label="精密实验台" aria-pressed="false"></button><button data-theme="gallery" title="极简展厅" aria-label="极简展厅" aria-pressed="false"></button></div></div>
+<div class="workspace">
+<div class="stage" id="stage"><canvas id="scene" aria-label="拖动旋转 Sharpa 灵巧手的三维视图"></canvas>
+<div class="stage-top"><span class="tag">SHARPA WAVE / 22 DOF</span><span class="mode-tag" id="modeTag">程序动作回放</span></div>
+<div class="stage-copy"><span class="overline" id="sceneEyebrow">SMALL CHALLENGE / BIG FEELING</span><h2 id="sceneTitle">接住，然后稳住。</h2><p id="sceneHint">收拢成托碗状，准备迎接一颗小球。</p></div>
+<div id="contactLegend" class="contact-legend"><span></span> 亮起的指节，正在接触物体</div>
+<div class="camera-frame floating-camera"><video id="cameraVideo" playsinline muted></video><canvas id="landmarks"></canvas><div id="cameraEmpty"><span class="camera-symbol">⌁</span><b id="cameraEmptyTitle">让你的手加入</b><span id="cameraEmptySub">开启摄像头，或先手动体验</span></div><span class="camera-corner">INPUT / <b id="inputText">DEMO</b></span></div>
+<div class="view-controls"><button data-view="iso" class="selected">3D</button><button data-view="top">俯视</button><button data-view="side">侧视</button><button id="wireBtn">骨架</button><button id="screenBtn" title="下载场景截图">截图 ↗</button></div>
+<div class="stage-footer"><span>拖动旋转 · 滚轮缩放</span><span id="contactLabel" aria-live="off">物体尚未投放</span></div>
+<div id="resultCard" class="result-card" hidden role="status"><span id="resultIcon">✳</span><h3 id="resultTitle"></h3><p id="resultText"></p><button id="againBtn">再来一局 ↗</button></div>
+<div id="loading" class="loading"><span class="spinner"></span><b>正在准备你的掌上世界</b><small>Sharpa 模型与本地物理引擎</small></div>
+</div>
+<aside class="control-panel">
+<div id="taskPanel" role="tabpanel" aria-labelledby="challengeTab">
+<div class="panel-heading"><span class="eyebrow" id="panelEyebrow">THE PALM CHALLENGE</span><span class="round-badge" id="levelBadge">01 / 03</span></div>
+<h2 id="panelTitle">掌心护球</h2><p id="panelDescription" class="panel-description">让手指参与接触，把小球稳定护在掌中 5 秒。</p>
+<div class="input-controls"><div class="section-label divider"><h3>连接你的手</h3><span id="inputBadge" class="mini-badge">回放</span></div>
+<div class="source-select"><button id="cameraBtn">▣ 开启摄像头</button><button id="manualBtn">手指滑杆</button><button id="replayBtn" class="active">演示</button></div>
+<p id="preloadStatus" class="preload-status" role="status">正在检查本机资源</p>
+<p id="cameraHint" class="hint">张开单手面对镜头并标定，然后分别弯曲手指控制关节。手腕由键盘移动，画面只在本地处理。</p>
+<div id="cameraSetup" class="camera-setup" hidden><div id="setupSteps" class="setup-steps"><span>1 准备</span><span>2 标定</span><span>3 控制</span></div><div class="setup-heading"><b id="setupTitle" role="status"></b><span id="setupPercent"></span></div><p id="setupMessage" aria-live="polite"></p><progress id="setupProgress" max="1" value="0"></progress><p id="setupElapsed" class="setup-elapsed"></p><div class="setup-actions"><button id="retryCameraBtn" hidden>重新连接</button><button id="closeCameraBtn" hidden>关闭摄像头</button></div><details id="cameraErrorDetails" hidden><summary>错误详情</summary><p id="cameraErrorText"></p></details></div>
+<div class="calibration-row"><button id="calibrateBtn" disabled>开始标定</button><button id="mirrorBtn" class="active" title="镜像相机预览">⇄ 镜像</button></div>
+</div>
+<div id="pickControls">
+<div class="fruit-scene-row"><label for="fruitScene">选形状</label><select id="fruitScene"><option value="mixed">四种握持形状</option><option value="round">四根圆柱</option></select><button id="resetFruitBtn" title="重新插好立柱">↺ 重来</button></div>
+<div class="score-card fruit-score"><div><span>已收进篮子</span><strong id="fruitCount">0 / 4</strong></div><div class="score-flower">♧</div><progress id="fruitProgress" max="4" value="0" aria-label="收纳进度"></progress><p id="fruitHint" role="status">对准握持线，向上拔出，再放入篮子</p></div>
+<button id="gripBtn" class="primary-action" aria-pressed="false">G · 辅助抓取</button>
+<p id="spatialStatus" class="spatial-status">键盘只移动手腕 · 摄像头只控制 22 个关节</p>
+<div class="keyboard-guide"><div><kbd>W A S D</kbd><span>或方向键 · 桌面平移</span></div><div><kbd>Q</kbd> 下降 <kbd>E</kbd> 上升 <kbd>Shift</kbd> 慢速</div><p>按住连续移动，松开即停 · 手腕侧向固定 · 拇指朝上</p></div>
+<div class="motion-tools"><label for="moveSpeed">移动速度</label><select id="moveSpeed"><option value="0.06">慢速</option><option value="0.12" selected>标准</option><option value="0.20">快速</option></select></div>
+<details class="spatial-manual"><summary>手腕位置滑杆 <span>无键盘时也可调整</span></summary>
+<div class="wrist-row"><label for="wristX">左右</label><input id="wristX" type="range" min="-300" max="300" step="1" value="0"><output id="wristXOut">0 cm</output></div>
+<div class="wrist-row"><label for="wristY">高低</label><input id="wristY" type="range" min="65" max="460" step="1" value="106"><output id="wristYOut">11 cm</output></div>
+<div class="wrist-row"><label for="wristZ">前后</label><input id="wristZ" type="range" min="-240" max="260" step="1" value="0"><output id="wristZOut">0 cm</output></div></details>
+<p class="assist-note">插槽让立柱保持直立。抓住后先按 E 拔出，再平移。<br>G 是可选抓取辅助，不改变手指姿态。<br>手部离开镜头时关节保持，键盘仍可移动手腕。</p>
+</div>
+<div id="challengeControls" hidden><div id="levelSelect" class="level-select" role="group" aria-label="挑战难度"><button data-level="0" class="selected">01 入门</button><button data-level="1">02 进阶</button><button data-level="2">03 挑战</button></div>
+<div class="score-card"><div><span>连续稳定</span><strong id="holdTime">0.0<small> / 5.0 s</small></strong></div><div class="score-flower" id="scoreFlower">✳</div><progress id="holdProgress" max="5" value="0" aria-label="连续稳定时间"></progress><p id="challengeHint" role="status">收拢手指，再点击下方按钮投球</p></div>
+<div class="personal-best"><span id="scoreSource">手动体验纪录 · 仅存本机</span><b id="bestScore">—</b></div>
+<button id="startBtn" class="primary-action">投球，开始挑战 <span>↗</span></button>
+</div>
+<div id="observeControls" hidden><div class="observe-note"><span>TOUCH, MADE VISIBLE</span><p>缓慢弯曲手指，观察接触在哪个指节出现，又在什么时候消失。</p></div><div class="object-buttons"><button id="ballBtn"><span class="object-icon ball"></span>投放小球</button><button id="cubeBtn"><span class="object-icon cube"></span>投放方块</button><button id="clearBtn" class="clear-btn" title="清空物体">↺</button></div><label class="toggle-row"><span>显示物体轨迹</span><input type="checkbox" id="trailToggle" checked></label><label class="toggle-row"><span>显示接触点</span><input type="checkbox" id="contactToggle" checked></label></div>
+</div>
+<details id="manualDetails" class="manual-details"><summary>五指控制 <span>试着轻轻收拢</span></summary><div id="fingerControls"></div><button id="openHandBtn" class="text-button">↺ 张开手</button></details>
+<div class="contact-readout"><div class="section-label"><h3>此刻的接触</h3><span class="mini-badge" id="contactCount">0 个指节</span></div><div id="fingerContacts" class="finger-contacts"><span data-finger="thumb">拇指<i></i></span><span data-finger="index">食指<i></i></span><span data-finger="middle">中指<i></i></span><span data-finger="ring">无名指<i></i></span><span data-finger="pinky">小指<i></i></span><span data-finger="palm">掌心<i></i></span></div><small>颜色表示接触状态，不代表压力大小</small></div>
+</aside></div>
+<div class="session-bar"><div class="toolbar-status"><span id="statusDot" class="dot"></span><span id="statusText" role="status">正在装载 Sharpa 模型</span></div><div class="session-actions"><button id="soundBtn" aria-pressed="false" title="开关声音">声音 关</button><button id="pauseBtn">Ⅱ 暂停</button><button id="reviewBtn" disabled>↶ 慢动作回看</button><button id="exportBtn" disabled>导出轨迹 ↓</button></div></div>
+<div id="reviewControls" class="review-controls" hidden><b>本次轨迹回看</b><button id="reviewPlayBtn" aria-label="暂停或播放回看">Ⅱ</button><input type="range" id="reviewSeek" min="0" max="1" value="0" step="1" aria-label="回看进度"><select id="reviewSpeed" aria-label="回看速度"><option value="0.25">0.25×</option><option value="0.5" selected>0.5×</option><option value="1">1×</option></select><button id="exitReviewBtn">返回实时</button><span>记录姿态回放</span></div>
+<details class="technical-details"><summary>运行状态与仿真说明 <span>浏览器本地计算 · 无需安装</span></summary><div class="technical-content"><div class="telemetry"><div><span>渲染</span><b id="fps">—</b><small>fps</small></div><div><span>识别＋求解</span><b id="latency">—</b><small>ms / 帧</small></div><div><span>向量残差</span><b id="residual">—</b><small>mm</small></div></div><p>立柱收纳中，键盘控制手腕三轴平移，手固定侧向、拇指朝上；摄像头沿用原有标定和 22 关节映射，分别控制各个手指。手指接触后合拢可自动握持物体，张手放下；G 为可选辅助，不会覆盖关节目标。接触物体后，受阻关节限制继续闭合，目标仍持续更新；未受阻关节继续跟随；插槽限制倾倒，底端拔出槽口后解除导向；原手部模型的碰撞形状参与抓握，张开手指释放物体。释放后立柱按重力和碰撞自然落下。手部跟踪丢失时关节保持，键盘输入不依赖跟踪。空格暂停，R 重来。<a href="guide.html">了解工作原理 ↗</a></p></div></details>
+</section>
+<section class="how-section" id="how"><div class="how-heading"><p class="eyebrow">YOUR FIRST LITTLE WIN</p><h2>拔出来，再放进去。</h2><p>一只手操作键盘，另一只手在摄像头前控制关节。</p></div><div class="how-grid"><article><span class="step-no">01</span><h3>让彼此认识</h3><p>开启摄像头，张开单手面对镜头。点击标定，等到绿色成功提示。</p></article><article><span class="step-no">02</span><h3>侧向握住，向上拔出</h3><p>WASD 靠近立柱，Q / E 对准浅色握持线。轻轻合拢手指握住立柱，再按 E 向上拔出插槽。碰到物体的关节会停住，其余关节继续跟随；G 可选辅助。</p></article><article><span class="step-no">03</span><h3>放进中央篮子</h3><p>先抬高到整个柱子越过篮沿，再平移到篮心。张开手释放立柱；使用了 G 辅助，再按 G 松开。落稳后才会计数。</p></article></div></section>
+<footer><span>DexHCI · 掌间</span><span>开源 · 浏览器本地计算 · 连续关节控制</span><a href="credits.html">模型与技术来源 ↗</a></footer>
+</main><div id="toast" role="status"></div>
+</body></html>

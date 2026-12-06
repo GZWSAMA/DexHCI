@@ -1,0 +1,13 @@
+node_modules/
+dist/
+web/vendor/
+research/results/
+test-results/
+.cache/
+.env
+.env.*
+*.log
+*.pem
+*.key
+.DS_Store
+__pycache__/

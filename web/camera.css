@@ -1,0 +1,16 @@
+.camera-setup{margin:10px 0 12px;padding:13px;background:#eef3e9;border:1px solid #d3dfca;border-radius:8px}
+.camera-setup[hidden],.camera-setup [hidden]{display:none!important}
+.setup-steps{display:flex;gap:6px;font-size:9px;color:#8b9685;margin-bottom:12px}
+.setup-steps span{flex:1;border-bottom:2px solid #d8e1d0;padding-bottom:5px}
+.setup-steps .current{color:#276f61;border-color:#276f61;font-weight:600}.setup-steps .done{color:#4b7059;border-color:#9bbf93}
+.setup-heading{display:flex;justify-content:space-between;gap:5px;align-items:center}.setup-heading b{font-size:12px;font-weight:600;color:#315c44}.setup-heading>span{font:12px sans-serif;color:#276f61}
+.camera-setup p{font-size:10px;line-height:1.7;margin:8px 0;color:#61765a}
+.camera-setup progress{width:100%;height:8px;accent-color:#276f61;border:0;border-radius:6px;overflow:hidden}
+.camera-setup progress::-webkit-progress-bar{background:#dce6d4;border-radius:6px}.camera-setup progress::-webkit-progress-value{background:#276f61;border-radius:6px;transition:width .15s}
+.camera-setup .setup-elapsed{font-size:9px;color:#7d8975;font-variant-numeric:tabular-nums}
+.setup-actions{display:flex;gap:8px;margin-top:8px}.setup-actions button{background:white;color:#416248;border:1px solid #ccd9c5;border-radius:5px;padding:6px 9px;font-size:10px}
+.camera-setup[data-phase="calibrated"]{background:#e6f1df;border-color:#9abe86}
+.camera-setup[data-phase="error"],.camera-setup[data-phase="calibration_timeout"]{background:#fbf0df;border-color:#e7c992}
+.camera-setup[data-phase="error"] .setup-heading b,.camera-setup[data-phase="calibration_timeout"] .setup-heading b{color:#956228}
+.camera-setup details{font-size:9px;color:#8b6a44;margin-top:10px;overflow-wrap:anywhere}
+.calibration-row button:first-child:not(:disabled){background:#276f61;color:white;border-color:#276f61}.control-panel{min-width:0}#cameraHint{color:#65765c}

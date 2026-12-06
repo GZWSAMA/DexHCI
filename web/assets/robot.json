@@ -1,0 +1,3223 @@
+{
+  "name": "right_sharpa_wave",
+  "root": "right_hand_C_MC",
+  "units": "meters/radians",
+  "links": [
+    {
+      "name": "right_hand_C_MC",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_hand_C_MC_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_hand_C_MC_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_hand_C_MC.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_thumb_CMC_VL",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_thumb_CMC_VL_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_thumb_CMC_VL_visual.glb"
+        }
+      ],
+      "collisions": []
+    },
+    {
+      "name": "right_thumb_MC",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_thumb_MC_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_thumb_MC_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_thumb_MC.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_thumb_MCP_VL",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_thumb_MCP_VL_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_thumb_MCP_VL_visual.glb"
+        }
+      ],
+      "collisions": []
+    },
+    {
+      "name": "right_thumb_PP",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_thumb_PP_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_thumb_PP_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_thumb_PP.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_thumb_DP",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "DP_Visual_HB1_TH.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/DP_Visual_HB1_TH.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "DP_HB1_TH.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_thumb_elastomer",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "elastomer_HB1_TH.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.2,
+            1.0,
+            0.2,
+            1.0
+          ],
+          "mesh": "/assets/meshes/elastomer_HB1_TH.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "elastomer_HB1_TH.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_thumb_fingertip",
+      "visuals": [],
+      "collisions": []
+    },
+    {
+      "name": "right_index_MCP_VL",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_MCP_VL_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_MCP_VL_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "MCP_VL.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_index_PP",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_PP_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_PP_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_PP.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_index_MP",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_MP_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_MP_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_MP.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_index_DP",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "DP_visual_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/DP_visual_HB1_4F.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "DP_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_index_elastomer",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "elastomer_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.2,
+            1.0,
+            0.2,
+            1.0
+          ],
+          "mesh": "/assets/meshes/elastomer_HB1_4F.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "elastomer_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_index_fingertip",
+      "visuals": [],
+      "collisions": []
+    },
+    {
+      "name": "right_middle_MCP_VL",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_MCP_VL_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_MCP_VL_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "MCP_VL.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_middle_PP",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_PP_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_PP_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_PP.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_middle_MP",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_MP_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_MP_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_MP.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_middle_DP",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "DP_visual_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/DP_visual_HB1_4F.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "DP_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_middle_elastomer",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "elastomer_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.2,
+            1.0,
+            0.2,
+            1.0
+          ],
+          "mesh": "/assets/meshes/elastomer_HB1_4F.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "elastomer_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_middle_fingertip",
+      "visuals": [],
+      "collisions": []
+    },
+    {
+      "name": "right_ring_MCP_VL",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_MCP_VL_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_MCP_VL_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "MCP_VL.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_ring_PP",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_PP_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_PP_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_PP.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_ring_MP",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_MP_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_MP_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_MP.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_ring_DP",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "DP_visual_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/DP_visual_HB1_4F.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "DP_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_ring_elastomer",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "elastomer_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.2,
+            1.0,
+            0.2,
+            1.0
+          ],
+          "mesh": "/assets/meshes/elastomer_HB1_4F.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "elastomer_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_ring_fingertip",
+      "visuals": [],
+      "collisions": []
+    },
+    {
+      "name": "right_pinky_MC",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_pinky_MC_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_pinky_MC_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_pinky_MC.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_pinky_MCP_VL",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_MCP_VL_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_MCP_VL_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "MCP_VL.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_pinky_PP",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_PP_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_PP_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_PP.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_pinky_MP",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_MP_visual.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/right_MP_visual.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "right_MP.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_pinky_DP",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "DP_visual_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1.0
+          ],
+          "mesh": "/assets/meshes/DP_visual_HB1_4F.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "DP_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_pinky_elastomer",
+      "visuals": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "elastomer_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.1,
+            1.0,
+            0.2,
+            1.0
+          ],
+          "mesh": "/assets/meshes/elastomer_HB1_4F.glb"
+        }
+      ],
+      "collisions": [
+        {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceMesh": "elastomer_HB1_4F.STL",
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": [
+            0.79216,
+            0.81961,
+            0.93333,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right_pinky_fingertip",
+      "visuals": [],
+      "collisions": []
+    }
+  ],
+  "joints": [
+    {
+      "name": "right_thumb_CMC_FE",
+      "type": "revolute",
+      "parent": "right_hand_C_MC",
+      "child": "right_thumb_CMC_VL",
+      "xyz": [
+        0.01,
+        0.026,
+        0.0214
+      ],
+      "rpy": [
+        3.1416,
+        0.0,
+        1.5708
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": -0.1745,
+      "upper": 1.9199,
+      "velocity": 11.84076833,
+      "effort": 3.3
+    },
+    {
+      "name": "right_thumb_CMC_AA",
+      "type": "revolute",
+      "parent": "right_thumb_CMC_VL",
+      "child": "right_thumb_MC",
+      "xyz": [
+        0.0,
+        -0.005,
+        0.0
+      ],
+      "rpy": [
+        -1.5708,
+        0.7854,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": -0.3491,
+      "upper": 0.3491,
+      "velocity": 11.84076833,
+      "effort": 3.3
+    },
+    {
+      "name": "right_thumb_MCP_FE",
+      "type": "revolute",
+      "parent": "right_thumb_MC",
+      "child": "right_thumb_MCP_VL",
+      "xyz": [
+        0.065,
+        -0.006,
+        0.010392
+      ],
+      "rpy": [
+        0.5236,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": -0.5236,
+      "upper": 1.3963,
+      "velocity": 16.07692878,
+      "effort": 1.864
+    },
+    {
+      "name": "right_thumb_MCP_AA",
+      "type": "revolute",
+      "parent": "right_thumb_MCP_VL",
+      "child": "right_thumb_PP",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        -1.5708,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": -0.3491,
+      "upper": 0.3491,
+      "velocity": 16.07692878,
+      "effort": 1.864
+    },
+    {
+      "name": "right_thumb_IP",
+      "type": "revolute",
+      "parent": "right_thumb_PP",
+      "child": "right_thumb_DP",
+      "xyz": [
+        0.039,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        1.5708,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": 0.0,
+      "upper": 1.7453,
+      "velocity": 11.61831603,
+      "effort": 0.638
+    },
+    {
+      "name": "right_thumb_elastomer_fix_joint",
+      "type": "fixed",
+      "parent": "right_thumb_DP",
+      "child": "right_thumb_elastomer",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        1.5708,
+        -1.5708,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lower": 0,
+      "upper": 0,
+      "velocity": 0,
+      "effort": 0
+    },
+    {
+      "name": "right_thumb_fingertip_fix_joint",
+      "type": "fixed",
+      "parent": "right_thumb_elastomer",
+      "child": "right_thumb_fingertip",
+      "xyz": [
+        0.0,
+        -0.027611,
+        0.0
+      ],
+      "rpy": [
+        1.5708,
+        1.5708,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lower": 0,
+      "upper": 0,
+      "velocity": 0,
+      "effort": 0
+    },
+    {
+      "name": "right_index_MCP_FE",
+      "type": "revolute",
+      "parent": "right_hand_C_MC",
+      "child": "right_index_MCP_VL",
+      "xyz": [
+        0.001,
+        0.0303,
+        0.0959
+      ],
+      "rpy": [
+        0.0,
+        -1.5708,
+        -1.5708
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": -0.17453293,
+      "upper": 1.5708,
+      "velocity": 16.07692878,
+      "effort": 1.864
+    },
+    {
+      "name": "right_index_MCP_AA",
+      "type": "revolute",
+      "parent": "right_index_MCP_VL",
+      "child": "right_index_PP",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        -1.5708,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": -0.3491,
+      "upper": 0.3491,
+      "velocity": 16.07692878,
+      "effort": 1.864
+    },
+    {
+      "name": "right_index_PIP",
+      "type": "revolute",
+      "parent": "right_index_PP",
+      "child": "right_index_MP",
+      "xyz": [
+        0.047,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        1.5708,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": 0.0,
+      "upper": 1.7453,
+      "velocity": 11.61831603,
+      "effort": 0.638
+    },
+    {
+      "name": "right_index_DIP",
+      "type": "revolute",
+      "parent": "right_index_MP",
+      "child": "right_index_DP",
+      "xyz": [
+        0.0315,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": 0.0,
+      "upper": 1.3963,
+      "velocity": 14.66594768,
+      "effort": 0.189369
+    },
+    {
+      "name": "right_index_elastomer_fix_joint",
+      "type": "fixed",
+      "parent": "right_index_DP",
+      "child": "right_index_elastomer",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        1.5708,
+        -1.5708,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lower": 0,
+      "upper": 0,
+      "velocity": 0,
+      "effort": 0
+    },
+    {
+      "name": "right_index_fingertip_fix_joint",
+      "type": "fixed",
+      "parent": "right_index_elastomer",
+      "child": "right_index_fingertip",
+      "xyz": [
+        0.0,
+        -0.026009,
+        0.0
+      ],
+      "rpy": [
+        1.5708,
+        1.5708,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lower": 0,
+      "upper": 0,
+      "velocity": 0,
+      "effort": 0
+    },
+    {
+      "name": "right_middle_MCP_FE",
+      "type": "revolute",
+      "parent": "right_hand_C_MC",
+      "child": "right_middle_MCP_VL",
+      "xyz": [
+        0.0,
+        0.01,
+        0.0989
+      ],
+      "rpy": [
+        0.0,
+        -1.5708,
+        -1.5708
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": -0.17453293,
+      "upper": 1.5708,
+      "velocity": 16.07692878,
+      "effort": 1.864
+    },
+    {
+      "name": "right_middle_MCP_AA",
+      "type": "revolute",
+      "parent": "right_middle_MCP_VL",
+      "child": "right_middle_PP",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        -1.5708,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": -0.3491,
+      "upper": 0.3491,
+      "velocity": 16.07692878,
+      "effort": 1.864
+    },
+    {
+      "name": "right_middle_PIP",
+      "type": "revolute",
+      "parent": "right_middle_PP",
+      "child": "right_middle_MP",
+      "xyz": [
+        0.047,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        1.5708,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": 0.0,
+      "upper": 1.7453,
+      "velocity": 11.61831603,
+      "effort": 0.638
+    },
+    {
+      "name": "right_middle_DIP",
+      "type": "revolute",
+      "parent": "right_middle_MP",
+      "child": "right_middle_DP",
+      "xyz": [
+        0.0315,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": 0.0,
+      "upper": 1.3963,
+      "velocity": 14.66594768,
+      "effort": 0.189369
+    },
+    {
+      "name": "right_middle_elastomer_fix_joint",
+      "type": "fixed",
+      "parent": "right_middle_DP",
+      "child": "right_middle_elastomer",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        1.5707963267949,
+        -1.5707963267949,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lower": 0,
+      "upper": 0,
+      "velocity": 0,
+      "effort": 0
+    },
+    {
+      "name": "right_middle_fingertip_fix_joint",
+      "type": "fixed",
+      "parent": "right_middle_elastomer",
+      "child": "right_middle_fingertip",
+      "xyz": [
+        0.0,
+        -0.0260092574262507,
+        0.0
+      ],
+      "rpy": [
+        1.5707963267949,
+        1.5707963267949,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lower": 0,
+      "upper": 0,
+      "velocity": 0,
+      "effort": 0
+    },
+    {
+      "name": "right_ring_MCP_FE",
+      "type": "revolute",
+      "parent": "right_hand_C_MC",
+      "child": "right_ring_MCP_VL",
+      "xyz": [
+        0.0015,
+        -0.0103,
+        0.0929
+      ],
+      "rpy": [
+        0.0,
+        -1.5708,
+        -1.5708
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": -0.17453293,
+      "upper": 1.5708,
+      "velocity": 16.07692878,
+      "effort": 1.864
+    },
+    {
+      "name": "right_ring_MCP_AA",
+      "type": "revolute",
+      "parent": "right_ring_MCP_VL",
+      "child": "right_ring_PP",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        -1.5708,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": -0.3491,
+      "upper": 0.3491,
+      "velocity": 16.07692878,
+      "effort": 1.864
+    },
+    {
+      "name": "right_ring_PIP",
+      "type": "revolute",
+      "parent": "right_ring_PP",
+      "child": "right_ring_MP",
+      "xyz": [
+        0.047,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        1.5708,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": 0.0,
+      "upper": 1.7453,
+      "velocity": 11.61831603,
+      "effort": 0.638
+    },
+    {
+      "name": "right_ring_DIP",
+      "type": "revolute",
+      "parent": "right_ring_MP",
+      "child": "right_ring_DP",
+      "xyz": [
+        0.0315,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": 0.0,
+      "upper": 1.3963,
+      "velocity": 14.66594768,
+      "effort": 0.189369
+    },
+    {
+      "name": "right_ring_elastomer_fix_joint",
+      "type": "fixed",
+      "parent": "right_ring_DP",
+      "child": "right_ring_elastomer",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        1.5708,
+        -1.5708,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lower": 0,
+      "upper": 0,
+      "velocity": 0,
+      "effort": 0
+    },
+    {
+      "name": "right_ring_fingertip_fix_joint",
+      "type": "fixed",
+      "parent": "right_ring_elastomer",
+      "child": "right_ring_fingertip",
+      "xyz": [
+        0.0,
+        -0.0260092574262503,
+        0.0
+      ],
+      "rpy": [
+        1.5707963267949,
+        1.5707963267949,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lower": 0,
+      "upper": 0,
+      "velocity": 0,
+      "effort": 0
+    },
+    {
+      "name": "right_pinky_CMC",
+      "type": "revolute",
+      "parent": "right_hand_C_MC",
+      "child": "right_pinky_MC",
+      "xyz": [
+        0.01136,
+        -0.0263,
+        0.0869
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        3.1416
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": 0.0,
+      "upper": 0.2618,
+      "velocity": 35.07416159,
+      "effort": 0.5285
+    },
+    {
+      "name": "right_pinky_MCP_FE",
+      "type": "revolute",
+      "parent": "right_pinky_MC",
+      "child": "right_pinky_MCP_VL",
+      "xyz": [
+        0.00836,
+        0.0048,
+        0.0
+      ],
+      "rpy": [
+        1.5708,
+        -1.5708,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": -0.17453293,
+      "upper": 1.5708,
+      "velocity": 16.07692878,
+      "effort": 1.864
+    },
+    {
+      "name": "right_pinky_MCP_AA",
+      "type": "revolute",
+      "parent": "right_pinky_MCP_VL",
+      "child": "right_pinky_PP",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        -1.5708,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": -0.3491,
+      "upper": 0.3491,
+      "velocity": 16.07692878,
+      "effort": 1.864
+    },
+    {
+      "name": "right_pinky_PIP",
+      "type": "revolute",
+      "parent": "right_pinky_PP",
+      "child": "right_pinky_MP",
+      "xyz": [
+        0.047,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        1.5708,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": 0.0,
+      "upper": 1.7453,
+      "velocity": 11.61831603,
+      "effort": 0.638
+    },
+    {
+      "name": "right_pinky_DIP",
+      "type": "revolute",
+      "parent": "right_pinky_MP",
+      "child": "right_pinky_DP",
+      "xyz": [
+        0.0315,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "lower": 0.0,
+      "upper": 1.3963,
+      "velocity": 14.66594768,
+      "effort": 0.189369
+    },
+    {
+      "name": "right_pinky_elastomer_fix_joint",
+      "type": "fixed",
+      "parent": "right_pinky_DP",
+      "child": "right_pinky_elastomer",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        1.5708,
+        -1.5708,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lower": 0,
+      "upper": 0,
+      "velocity": 0,
+      "effort": 0
+    },
+    {
+      "name": "right_pinky_fingertip_fix_joint",
+      "type": "fixed",
+      "parent": "right_pinky_elastomer",
+      "child": "right_pinky_fingertip",
+      "xyz": [
+        0.0,
+        -0.026009,
+        0.0
+      ],
+      "rpy": [
+        1.5708,
+        1.5708,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lower": 0,
+      "upper": 0,
+      "velocity": 0,
+      "effort": 0
+    }
+  ],
+  "dofNames": [
+    "right_thumb_CMC_FE",
+    "right_thumb_CMC_AA",
+    "right_thumb_MCP_FE",
+    "right_thumb_MCP_AA",
+    "right_thumb_IP",
+    "right_index_MCP_FE",
+    "right_index_MCP_AA",
+    "right_index_PIP",
+    "right_index_DIP",
+    "right_middle_MCP_FE",
+    "right_middle_MCP_AA",
+    "right_middle_PIP",
+    "right_middle_DIP",
+    "right_ring_MCP_FE",
+    "right_ring_MCP_AA",
+    "right_ring_PIP",
+    "right_ring_DIP",
+    "right_pinky_CMC",
+    "right_pinky_MCP_FE",
+    "right_pinky_MCP_AA",
+    "right_pinky_PIP",
+    "right_pinky_DIP"
+  ],
+  "targets": [
+    {
+      "origin": "right_hand_C_MC",
+      "task": "right_thumb_fingertip",
+      "humanOrigin": 0,
+      "humanTask": 4
+    },
+    {
+      "origin": "right_hand_C_MC",
+      "task": "right_index_fingertip",
+      "humanOrigin": 0,
+      "humanTask": 8
+    },
+    {
+      "origin": "right_hand_C_MC",
+      "task": "right_middle_fingertip",
+      "humanOrigin": 0,
+      "humanTask": 12
+    },
+    {
+      "origin": "right_hand_C_MC",
+      "task": "right_ring_fingertip",
+      "humanOrigin": 0,
+      "humanTask": 16
+    },
+    {
+      "origin": "right_hand_C_MC",
+      "task": "right_pinky_fingertip",
+      "humanOrigin": 0,
+      "humanTask": 20
+    },
+    {
+      "origin": "right_hand_C_MC",
+      "task": "right_thumb_MC",
+      "humanOrigin": 0,
+      "humanTask": 2
+    },
+    {
+      "origin": "right_thumb_MC",
+      "task": "right_thumb_DP",
+      "humanOrigin": 2,
+      "humanTask": 3
+    },
+    {
+      "origin": "right_index_PP",
+      "task": "right_index_DP",
+      "humanOrigin": 6,
+      "humanTask": 7
+    },
+    {
+      "origin": "right_middle_PP",
+      "task": "right_middle_DP",
+      "humanOrigin": 10,
+      "humanTask": 11
+    },
+    {
+      "origin": "right_ring_PP",
+      "task": "right_ring_DP",
+      "humanOrigin": 14,
+      "humanTask": 15
+    },
+    {
+      "origin": "right_pinky_PP",
+      "task": "right_pinky_DP",
+      "humanOrigin": 18,
+      "humanTask": 19
+    },
+    {
+      "origin": "right_thumb_DP",
+      "task": "right_thumb_fingertip",
+      "humanOrigin": 3,
+      "humanTask": 4
+    },
+    {
+      "origin": "right_index_DP",
+      "task": "right_index_fingertip",
+      "humanOrigin": 7,
+      "humanTask": 8
+    },
+    {
+      "origin": "right_middle_DP",
+      "task": "right_middle_fingertip",
+      "humanOrigin": 11,
+      "humanTask": 12
+    },
+    {
+      "origin": "right_ring_DP",
+      "task": "right_ring_fingertip",
+      "humanOrigin": 15,
+      "humanTask": 16
+    },
+    {
+      "origin": "right_pinky_DP",
+      "task": "right_pinky_fingertip",
+      "humanOrigin": 19,
+      "humanTask": 20
+    }
+  ],
+  "collisionBoxes": [
+    {
+      "link": "right_hand_C_MC",
+      "center": [
+        0.00034025125205516815,
+        0.0010913293808698654,
+        0.04320486634969709
+      ],
+      "halfExtents": [
+        0.024947745725512505,
+        0.04258555732667446,
+        0.043204866349697134
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "right_hand_C_MC.STL",
+      "sourceSHA256": "8c52941db271e9331f0b32ec581c078af7f8cb372fb97f021d5b1dec2d2426ae",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_thumb_MC",
+      "center": [
+        0.037298615323379636,
+        -0.010341085493564606,
+        0.010749076027423143
+      ],
+      "halfExtents": [
+        0.03242494608275592,
+        0.02035205066204071,
+        0.018345102202147245
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "right_thumb_MC.STL",
+      "sourceSHA256": "deb6d97eb2d7223d72c23ebb32f874644dcf78848389f14dcabe3016aae5dd6c",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_thumb_PP",
+      "center": [
+        0.027386448811739683,
+        7.301568984985352e-07,
+        -0.0010717064142227173
+      ],
+      "halfExtents": [
+        0.01858691545203328,
+        0.009832318872213364,
+        0.011557565070688725
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "right_thumb_PP.STL",
+      "sourceSHA256": "795b35f943c4272314d5e72497aaea2ef998458b0259a6609577d3694aeff869",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_thumb_DP",
+      "center": [
+        0.01619593612849703,
+        -0.0018597349990159273,
+        0.0
+      ],
+      "halfExtents": [
+        0.016195936128497217,
+        0.00876057124696672,
+        0.009110020473599434
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "DP_HB1_TH.STL",
+      "sourceSHA256": "df2dcfc770ecf81e893a65d28994ff608556156f4e9a0b447086ab6de485cd75",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_thumb_elastomer",
+      "center": [
+        5.257315933704376e-07,
+        -0.021019340492784977,
+        -0.0007737085688859224
+      ],
+      "halfExtents": [
+        0.008132652845233679,
+        0.009836274199187756,
+        0.00703251245431602
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "elastomer_HB1_TH.STL",
+      "sourceSHA256": "437f363ca7a40b6e9b9152ebb81db249c51de71565cdb44b7df6e2cdf0da3312",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_index_MCP_VL",
+      "center": [
+        -0.000350000336766243,
+        0.0004000002518296242,
+        0.0
+      ],
+      "halfExtents": [
+        0.010350000113248825,
+        0.010999999940395355,
+        0.00570000009611249
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "MCP_VL.STL",
+      "sourceSHA256": "350f66d656fef760a7f4f0c4a026951e9d831ca65a9c5e4e34825b694ed6b11a",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_index_PP",
+      "center": [
+        0.03194953175261617,
+        -9.641516953706741e-06,
+        0.00020197266712784767
+      ],
+      "halfExtents": [
+        0.022299531381577253,
+        0.009336003568023443,
+        0.010995440650731325
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "right_PP.STL",
+      "sourceSHA256": "ed975b59e2569759ff28a397dab71d84667161d3b90b41d625bc5e1f5ac6536c",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_index_MP",
+      "center": [
+        0.018245312275666947,
+        -0.0005010808818042278,
+        0.0
+      ],
+      "halfExtents": [
+        0.01825545832298303,
+        0.00930766062811017,
+        0.008558937348425388
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "right_MP.STL",
+      "sourceSHA256": "98ad7e6e990f61857d6ad28860bba7e0dcba78761a513d60fdc527e9d56bbe8e",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_index_DP",
+      "center": [
+        0.014294391439761966,
+        -0.001531757414340973,
+        -6.775138899683952e-06
+      ],
+      "halfExtents": [
+        0.013294391392264515,
+        0.007369428873062134,
+        0.007626071805134416
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "DP_HB1_4F.STL",
+      "sourceSHA256": "b28a529aadb4a084912f3697b117ba43fd13c6f3136e48166b5dd1616d9f3eef",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_index_elastomer",
+      "center": [
+        2.6030465960502625e-07,
+        -0.017183799063786864,
+        -0.0010503192897886038
+      ],
+      "halfExtents": [
+        0.00683333957567811,
+        0.009966269368305802,
+        0.005801718449220061
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "elastomer_HB1_4F.STL",
+      "sourceSHA256": "88b214c5c614b4b5f0c7cf195a90825b41e20745b1b65442854b371ff065e858",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_middle_MCP_VL",
+      "center": [
+        -0.000350000336766243,
+        0.0004000002518296242,
+        0.0
+      ],
+      "halfExtents": [
+        0.010350000113248825,
+        0.010999999940395355,
+        0.00570000009611249
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "MCP_VL.STL",
+      "sourceSHA256": "350f66d656fef760a7f4f0c4a026951e9d831ca65a9c5e4e34825b694ed6b11a",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_middle_PP",
+      "center": [
+        0.03194953175261617,
+        -9.641516953706741e-06,
+        0.00020197266712784767
+      ],
+      "halfExtents": [
+        0.022299531381577253,
+        0.009336003568023443,
+        0.010995440650731325
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "right_PP.STL",
+      "sourceSHA256": "ed975b59e2569759ff28a397dab71d84667161d3b90b41d625bc5e1f5ac6536c",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_middle_MP",
+      "center": [
+        0.018245312275666947,
+        -0.0005010808818042278,
+        0.0
+      ],
+      "halfExtents": [
+        0.01825545832298303,
+        0.00930766062811017,
+        0.008558937348425388
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "right_MP.STL",
+      "sourceSHA256": "98ad7e6e990f61857d6ad28860bba7e0dcba78761a513d60fdc527e9d56bbe8e",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_middle_DP",
+      "center": [
+        0.014294391439761966,
+        -0.001531757414340973,
+        -6.775138899683952e-06
+      ],
+      "halfExtents": [
+        0.013294391392264515,
+        0.007369428873062134,
+        0.007626071805134416
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "DP_HB1_4F.STL",
+      "sourceSHA256": "b28a529aadb4a084912f3697b117ba43fd13c6f3136e48166b5dd1616d9f3eef",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_middle_elastomer",
+      "center": [
+        2.6030465960502625e-07,
+        -0.017183799063786864,
+        -0.0010503192897886038
+      ],
+      "halfExtents": [
+        0.00683333957567811,
+        0.009966269368305802,
+        0.005801718449220061
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "elastomer_HB1_4F.STL",
+      "sourceSHA256": "88b214c5c614b4b5f0c7cf195a90825b41e20745b1b65442854b371ff065e858",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_ring_MCP_VL",
+      "center": [
+        -0.000350000336766243,
+        0.0004000002518296242,
+        0.0
+      ],
+      "halfExtents": [
+        0.010350000113248825,
+        0.010999999940395355,
+        0.00570000009611249
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "MCP_VL.STL",
+      "sourceSHA256": "350f66d656fef760a7f4f0c4a026951e9d831ca65a9c5e4e34825b694ed6b11a",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_ring_PP",
+      "center": [
+        0.03194953175261617,
+        -9.641516953706741e-06,
+        0.00020197266712784767
+      ],
+      "halfExtents": [
+        0.022299531381577253,
+        0.009336003568023443,
+        0.010995440650731325
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "right_PP.STL",
+      "sourceSHA256": "ed975b59e2569759ff28a397dab71d84667161d3b90b41d625bc5e1f5ac6536c",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_ring_MP",
+      "center": [
+        0.018245312275666947,
+        -0.0005010808818042278,
+        0.0
+      ],
+      "halfExtents": [
+        0.01825545832298303,
+        0.00930766062811017,
+        0.008558937348425388
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "right_MP.STL",
+      "sourceSHA256": "98ad7e6e990f61857d6ad28860bba7e0dcba78761a513d60fdc527e9d56bbe8e",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_ring_DP",
+      "center": [
+        0.014294391439761966,
+        -0.001531757414340973,
+        -6.775138899683952e-06
+      ],
+      "halfExtents": [
+        0.013294391392264515,
+        0.007369428873062134,
+        0.007626071805134416
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "DP_HB1_4F.STL",
+      "sourceSHA256": "b28a529aadb4a084912f3697b117ba43fd13c6f3136e48166b5dd1616d9f3eef",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_ring_elastomer",
+      "center": [
+        2.6030465960502625e-07,
+        -0.017183799063786864,
+        -0.0010503192897886038
+      ],
+      "halfExtents": [
+        0.00683333957567811,
+        0.009966269368305802,
+        0.005801718449220061
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "elastomer_HB1_4F.STL",
+      "sourceSHA256": "88b214c5c614b4b5f0c7cf195a90825b41e20745b1b65442854b371ff065e858",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_pinky_MC",
+      "center": [
+        0.012032435741275549,
+        0.007538504898548126,
+        -0.03347738832235336
+      ],
+      "halfExtents": [
+        0.022238718811422586,
+        0.012284016236662865,
+        0.022240564227104187
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "right_pinky_MC.STL",
+      "sourceSHA256": "1f8207aff0f2f6ca2f1de1a8bbbbcd4183300bc3778d55821c2aae9b490b7dd3",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_pinky_MCP_VL",
+      "center": [
+        -0.000350000336766243,
+        0.0004000002518296242,
+        0.0
+      ],
+      "halfExtents": [
+        0.010350000113248825,
+        0.010999999940395355,
+        0.00570000009611249
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "MCP_VL.STL",
+      "sourceSHA256": "350f66d656fef760a7f4f0c4a026951e9d831ca65a9c5e4e34825b694ed6b11a",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_pinky_PP",
+      "center": [
+        0.03194953175261617,
+        -9.641516953706741e-06,
+        0.00020197266712784767
+      ],
+      "halfExtents": [
+        0.022299531381577253,
+        0.009336003568023443,
+        0.010995440650731325
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "right_PP.STL",
+      "sourceSHA256": "ed975b59e2569759ff28a397dab71d84667161d3b90b41d625bc5e1f5ac6536c",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_pinky_MP",
+      "center": [
+        0.018245312275666947,
+        -0.0005010808818042278,
+        0.0
+      ],
+      "halfExtents": [
+        0.01825545832298303,
+        0.00930766062811017,
+        0.008558937348425388
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "right_MP.STL",
+      "sourceSHA256": "98ad7e6e990f61857d6ad28860bba7e0dcba78761a513d60fdc527e9d56bbe8e",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_pinky_DP",
+      "center": [
+        0.014294391439761966,
+        -0.001531757414340973,
+        -6.775138899683952e-06
+      ],
+      "halfExtents": [
+        0.013294391392264515,
+        0.007369428873062134,
+        0.007626071805134416
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "DP_HB1_4F.STL",
+      "sourceSHA256": "b28a529aadb4a084912f3697b117ba43fd13c6f3136e48166b5dd1616d9f3eef",
+      "approximation": "local-axis-aligned-bounding-box"
+    },
+    {
+      "link": "right_pinky_elastomer",
+      "center": [
+        2.6030465960502625e-07,
+        -0.017183799063786864,
+        -0.0010503192897886038
+      ],
+      "halfExtents": [
+        0.00683333957567811,
+        0.009966269368305802,
+        0.005801718449220061
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ],
+      "sourceMesh": "elastomer_HB1_4F.STL",
+      "sourceSHA256": "88b214c5c614b4b5f0c7cf195a90825b41e20745b1b65442854b371ff065e858",
+      "approximation": "local-axis-aligned-bounding-box"
+    }
+  ],
+  "palmNormal": [
+    1,
+    0,
+    0
+  ],
+  "fingerForward": [
+    0,
+    0,
+    1
+  ],
+  "palmUpRootRPY": [
+    0,
+    0,
+    1.5707963267948966
+  ],
+  "attribution": {
+    "copyright": "Copyright 2026 Sharpa Group",
+    "license": "Apache-2.0",
+    "licenseFile": "/assets/robot-LICENSE.txt",
+    "modifications": "URDF serialized to JSON; original STL visual meshes converted to GLB; collision meshes approximated by local bounding boxes."
+  },
+  "neutralPositions": {
+    "right_hand_C_MC": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "right_thumb_CMC_VL": [
+      0.01,
+      0.026,
+      0.0214
+    ],
+    "right_thumb_MC": [
+      0.005000000000168656,
+      0.025999981633974482,
+      0.02140003673205103
+    ],
+    "right_thumb_MCP_VL": [
+      0.015392144115602049,
+      0.0762044976574561,
+      0.06311937967428877
+    ],
+    "right_thumb_PP": [
+      0.015392144115602049,
+      0.0762044976574561,
+      0.06311937967428877
+    ],
+    "right_thumb_DP": [
+      0.015392245412741423,
+      0.10378161147595244,
+      0.09069659478806408
+    ],
+    "right_thumb_elastomer": [
+      0.015392245412741423,
+      0.10378161147595244,
+      0.09069659478806408
+    ],
+    "right_thumb_fingertip": [
+      0.015392455672196667,
+      0.12330547470427097,
+      0.11022058222909933
+    ],
+    "right_index_MCP_VL": [
+      0.001,
+      0.0303,
+      0.0959
+    ],
+    "right_index_PP": [
+      0.001,
+      0.0303,
+      0.0959
+    ],
+    "right_index_MP": [
+      0.0010000000006341445,
+      0.030300172640639857,
+      0.14289999999968292
+    ],
+    "right_index_DP": [
+      0.0010000000010591563,
+      0.03030028834660061,
+      0.17439999999947042
+    ],
+    "right_index_elastomer": [
+      0.0010000000010591563,
+      0.03030028834660061,
+      0.17439999999947042
+    ],
+    "right_index_fingertip": [
+      0.001000095538152538,
+      0.030300479419032748,
+      0.2004089999985931
+    ],
+    "right_middle_MCP_VL": [
+      0.0,
+      0.01,
+      0.0989
+    ],
+    "right_middle_PP": [
+      0.0,
+      0.01,
+      0.0989
+    ],
+    "right_middle_MP": [
+      6.341444793688118e-13,
+      0.010000172640639857,
+      0.14589999999968292
+    ],
+    "right_middle_DP": [
+      1.0591562049032281e-12,
+      0.010000288346600612,
+      0.17739999999947043
+    ],
+    "right_middle_elastomer": [
+      1.0591562049032281e-12,
+      0.010000288346600612,
+      0.17739999999947043
+    ],
+    "right_middle_fingertip": [
+      1.4101752503149939e-12,
+      0.010000383883937815,
+      0.20340925742554566
+    ],
+    "right_ring_MCP_VL": [
+      0.0015,
+      -0.0103,
+      0.0929
+    ],
+    "right_ring_PP": [
+      0.0015,
+      -0.0103,
+      0.0929
+    ],
+    "right_ring_MP": [
+      0.0015000000006341445,
+      -0.010299827359360143,
+      0.13989999999968292
+    ],
+    "right_ring_DP": [
+      0.0015000000010591563,
+      -0.010299711653399388,
+      0.17139999999947042
+    ],
+    "right_ring_elastomer": [
+      0.0015000000010591563,
+      -0.010299711653399388,
+      0.17139999999947042
+    ],
+    "right_ring_fingertip": [
+      0.0015000955390981245,
+      -0.010299520579076096,
+      0.1974092574248434
+    ],
+    "right_pinky_MC": [
+      0.01136,
+      -0.0263,
+      0.0869
+    ],
+    "right_pinky_MCP_VL": [
+      0.003000035262994586,
+      -0.0311000614158598,
+      0.0869
+    ],
+    "right_pinky_PP": [
+      0.003000035262994586,
+      -0.0311000614158598,
+      0.0869
+    ],
+    "right_pinky_MP": [
+      0.0030002079036344385,
+      -0.031100061414591512,
+      0.13389999999968294
+    ],
+    "right_pinky_DP": [
+      0.003000323609595191,
+      -0.031100061413741487,
+      0.16539999999947042
+    ],
+    "right_pinky_elastomer": [
+      0.003000323609595191,
+      -0.031100061413741487,
+      0.16539999999947042
+    ],
+    "right_pinky_fingertip": [
+      0.003000514681325472,
+      -0.031099965875595336,
+      0.1914089999985931
+    ]
+  },
+  "neutralVisualBoundsMeters": [
+    [
+      -0.024631276726722717,
+      -0.04615245605016353,
+      -0.004866914823651314
+    ],
+    [
+      0.034094406915597994,
+      0.13643427811138667,
+      0.20498887048236009
+    ]
+  ],
+  "sourceURDFSHA256": "7a9ab7f824482d23765b2da40b7e96fc605e7e70eda4615a5ca51fea88afb845"
+}

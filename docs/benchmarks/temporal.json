@@ -1,0 +1,45 @@
+{
+  "protocol": {
+    "frames": 1200,
+    "hz": 30,
+    "seconds": 40,
+    "warmup_excluded_seconds": 2,
+    "seed": "deterministic sinusoids, no random input",
+    "frequency_hz": [
+      0.1,
+      0.202
+    ],
+    "filter": {
+      "minCutoff": 1.5,
+      "beta": 0.12
+    },
+    "execution": "4 steps at 120 Hz, 4 rad/s limit, no object contact",
+    "scope": "Synthetic reachable smooth motion; geometric tracking error, not measured camera latency."
+  },
+  "summary": {
+    "raw": {
+      "n": 1140,
+      "mean": 0.47435144365521315,
+      "median": 0.11082685220671673,
+      "p95": 3.486650444756244,
+      "max": 8.912830585694435,
+      "min": 0.03236898911215581
+    },
+    "filtered": {
+      "n": 1140,
+      "mean": 3.6971578889215673,
+      "median": 3.520787434868262,
+      "p95": 5.664682894741787,
+      "max": 9.577165658596211,
+      "min": 1.6423879524802045
+    },
+    "executed": {
+      "n": 1140,
+      "mean": 3.7117969393444,
+      "median": 3.5230052994601113,
+      "p95": 5.679936929199675,
+      "max": 9.577165658596211,
+      "min": 1.6423879524802045
+    }
+  }
+}
