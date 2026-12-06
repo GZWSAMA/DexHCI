@@ -2,7 +2,7 @@
 
 <h3 align="center">用手表达姿态，用键盘掌控空间。</h3>
 
-<p align="center"><a href="https://genwm.cn/sharpa/"><b>在线体验 ↗</b></a> · <a href="README.md">English</a> · <a href="docs/evaluation.md">定量分析</a> · <a href="https://genwm.cn/sharpa/presentation-20261205/preview.html">讲解 PPT</a></p>
+<p align="center"><a href="https://gzwsama.github.io/DexHCI/"><b>GitHub Pages 在线体验 ↗</b></a> · <a href="https://genwm.cn/sharpa/">备用体验入口</a> · <a href="README.md">English</a> · <a href="docs/evaluation.md">定量分析</a> · <a href="https://genwm.cn/sharpa/presentation-20261205/preview.html">讲解 PPT</a></p>
 
 **DexHCI** 是一个开源的浏览器灵巧手人机交互平台：普通摄像头识别手型，将连续动作映射到 Sharpa Wave 的 **22 个关节**；键盘独立控制手腕的 **3 个平移自由度**。从插槽抓起立柱，再放进中央篮子，让手型表达、空间定位和物理反馈形成完整交互。
 

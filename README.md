@@ -12,7 +12,8 @@
 <h3 align="center">Your fingers shape the motion. Your keyboard places the hand.</h3>
 
 <p align="center">
-  <a href="https://genwm.cn/sharpa/"><b>Try the live demo ↗</b></a> ·
+  <a href="https://gzwsama.github.io/DexHCI/"><b>Try on GitHub Pages ↗</b></a> ·
+  <a href="https://genwm.cn/sharpa/">Alternative demo</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="docs/architecture.md">Architecture</a> ·
   <a href="docs/evaluation.md">Evaluation</a> ·
