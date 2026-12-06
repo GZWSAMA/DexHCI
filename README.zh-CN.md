@@ -66,4 +66,12 @@ npx playwright install chromium
 npm run test:browser
 ```
 
+## 项目贡献者
+
+| [<img src="https://avatars.githubusercontent.com/u/87168098?s=96" width="72" alt="GZWSAMA">](https://github.com/GZWSAMA) | [<img src="https://avatars.githubusercontent.com/u/321021274?s=96" width="72" alt="chenhanning2026">](https://github.com/chenhanning2026) | [<img src="https://avatars.githubusercontent.com/u/205317756?s=96" width="72" alt="Daybreak-css">](https://github.com/Daybreak-css) |
+| :---: | :---: | :---: |
+| **[Zheng Geng](https://github.com/GZWSAMA)** | **[chenhanning2026](https://github.com/chenhanning2026)** | **[Daybreak-css](https://github.com/Daybreak-css)** |
+| 项目维护者 | 共同贡献者 | 共同贡献者 |
+| [@GZWSAMA](https://github.com/GZWSAMA) | [chenhanning2026@ia.ac.cn](mailto:chenhanning2026@ia.ac.cn) | [chenshushen22@mails.ucas.ac.cn](mailto:chenshushen22@mails.ucas.ac.cn) |
+
 欢迎围绕同用户标定、遮挡恢复、交互提示与用户评估贡献改进。提交前请阅读 [贡献指南](CONTRIBUTING.md)。项目代码使用 [Apache-2.0](LICENSE)，第三方资产保留各自授权与来源，见 [第三方声明](THIRD_PARTY_NOTICES.md)。

@@ -124,6 +124,14 @@ The browser check starts and stops its own local server. A physical webcam is no
 
 The first release packages the working browser prototype and its evaluations. Useful next steps include same-user calibration studies, better handling of occlusion and extreme finger poses, broader browser coverage, and controlled HCI task studies. Contributions should preserve continuous retargeting and explicitly distinguish desired joint targets from contact-limited execution.
 
+## Contributors
+
+| [<img src="https://avatars.githubusercontent.com/u/87168098?s=96" width="72" alt="GZWSAMA">](https://github.com/GZWSAMA) | [<img src="https://avatars.githubusercontent.com/u/321021274?s=96" width="72" alt="chenhanning2026">](https://github.com/chenhanning2026) | [<img src="https://avatars.githubusercontent.com/u/205317756?s=96" width="72" alt="Daybreak-css">](https://github.com/Daybreak-css) |
+| :---: | :---: | :---: |
+| **[Zheng Geng](https://github.com/GZWSAMA)** | **[chenhanning2026](https://github.com/chenhanning2026)** | **[Daybreak-css](https://github.com/Daybreak-css)** |
+| Maintainer | Co-contributor | Co-contributor |
+| [@GZWSAMA](https://github.com/GZWSAMA) | [chenhanning2026@ia.ac.cn](mailto:chenhanning2026@ia.ac.cn) | [chenshushen22@mails.ucas.ac.cn](mailto:chenshushen22@mails.ucas.ac.cn) |
+
 ## Acknowledgments and license
 
 Built with [Sharpa's model and retargeting configuration](https://github.com/sharpa-robotics/sharpa-vision-retargeting-sdk), [MediaPipe](https://github.com/google-ai-edge/mediapipe), [Three.js](https://threejs.org/), [Rapier](https://rapier.rs/), and the [1€ Filter](https://gery.casiez.net/1euro/). Independent project; not an official Sharpa product.
